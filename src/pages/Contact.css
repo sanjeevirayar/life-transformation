@@ -1,0 +1,840 @@
+/* =========================================================
+   CONTACT PAGE — ISOLATED LAYOUT
+========================================================= */
+
+.journey-contact {
+  width: 100%;
+  padding: 130px 0 145px;
+  background: var(--ivory-light);
+}
+
+.journey-contact-shell {
+  width: min(88%, 1240px);
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: minmax(0, 0.78fr) minmax(0, 1.22fr);
+  gap: 90px;
+
+  align-items: start;
+}
+
+
+/* =========================================================
+   LEFT COLUMN
+========================================================= */
+
+.journey-contact-copy {
+  min-width: 0;
+}
+
+.journey-contact-kicker {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  margin-bottom: 25px;
+
+  color: var(--gold);
+
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.journey-contact-kicker > span {
+  width: 38px;
+  height: 1px;
+  background: var(--gold);
+}
+
+.journey-contact-copy h2 {
+  margin: 0;
+
+  color: var(--forest-deep);
+
+  font-family: var(--serif);
+  font-size: clamp(50px, 4.4vw, 70px);
+  font-weight: 400;
+
+  line-height: 0.96;
+  letter-spacing: -0.03em;
+}
+
+.journey-contact-copy h2 em {
+  color: var(--gold);
+  font-weight: 400;
+}
+
+.journey-contact-lead {
+  max-width: 440px;
+
+  margin: 32px 0 0;
+
+  color: var(--forest);
+
+  font-family: var(--serif);
+  font-size: 21px;
+
+  line-height: 1.5;
+}
+
+.journey-contact-text {
+  max-width: 440px;
+
+  margin: 20px 0 0;
+
+  color: var(--muted);
+
+  font-size: 11px;
+  line-height: 1.9;
+}
+
+
+/* =========================================================
+   LEFT POINTS
+========================================================= */
+
+.journey-contact-points {
+  max-width: 440px;
+
+  margin-top: 42px;
+
+  border-top: 1px solid var(--border);
+}
+
+.journey-contact-points > div {
+  display: grid;
+  grid-template-columns: 42px minmax(0, 1fr);
+  gap: 16px;
+
+  padding: 18px 0;
+
+  border-bottom: 1px solid var(--border);
+}
+
+.journey-contact-points span {
+  color: var(--gold);
+
+  font-size: 8px;
+  letter-spacing: 0.15em;
+}
+
+.journey-contact-points p {
+  margin: 0;
+
+  color: var(--muted);
+
+  font-size: 10px;
+  line-height: 1.8;
+}
+
+
+/* =========================================================
+   DIRECT CONTACT
+========================================================= */
+
+.journey-direct-contact {
+  max-width: 440px;
+
+  margin-top: 38px;
+}
+
+.journey-direct-label {
+  display: block;
+
+  margin-bottom: 14px;
+
+  color: var(--gold);
+
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.journey-phone {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+
+  padding: 17px 18px;
+
+  border: 1px solid rgba(179, 151, 92, 0.28);
+
+  transition:
+    background 0.3s ease,
+    border-color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.journey-phone:hover {
+  background: var(--blush-soft);
+  border-color: var(--gold);
+
+  transform: translateY(-2px);
+}
+
+.journey-phone-icon {
+  width: 42px;
+  height: 42px;
+
+  flex: 0 0 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid var(--gold-light);
+  border-radius: 50%;
+
+  color: var(--gold);
+
+  font-size: 14px;
+}
+
+.journey-phone > div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.journey-phone small {
+  color: var(--muted);
+
+  font-size: 8px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.journey-phone strong {
+  color: var(--forest-deep);
+
+  font-family: var(--serif);
+  font-size: 21px;
+  font-weight: 400;
+}
+
+/* =========================================================
+   DIRECT CONTACT CARD
+========================================================= */
+
+.journey-direct-card {
+  width: 100%;
+
+  border: 1px solid rgba(179, 151, 92, 0.28);
+}
+
+
+/* individual contact rows */
+
+.journey-direct-row {
+  display: flex;
+  align-items: center;
+
+  gap: 15px;
+
+  padding: 17px 18px;
+
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+
+.journey-direct-row + .journey-direct-row {
+  border-top: 1px solid rgba(179, 151, 92, 0.20);
+}
+
+
+.journey-direct-row:hover {
+  background: var(--blush-soft);
+}
+
+
+/* icon */
+
+.journey-direct-icon {
+  width: 42px;
+  height: 42px;
+
+  flex: 0 0 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid var(--gold-light);
+  border-radius: 50%;
+
+  color: var(--gold);
+
+  font-size: 14px;
+}
+
+
+/* text */
+
+.journey-direct-details {
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 4px;
+}
+
+
+.journey-direct-details small {
+  color: var(--muted);
+
+  font-size: 11px;
+  font-weight: 500;
+
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+
+.journey-direct-details strong {
+  color: var(--forest-deep);
+
+  font-family: var(--serif);
+
+  font-size: 21px;
+  font-weight: 400;
+
+  line-height: 1.25;
+}
+
+
+.journey-email-address {
+  overflow-wrap: anywhere;
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+  .journey-direct-row {
+    padding: 16px;
+  }
+
+
+  .journey-direct-details strong {
+    font-size: 18px;
+  }
+
+}
+
+/* =========================================================
+   FORM CARD
+========================================================= */
+
+.journey-contact-card {
+  width: 100%;
+  min-width: 0;
+
+  padding: 48px;
+
+  box-sizing: border-box;
+
+  background: #faf7f1;
+
+  border: 1px solid var(--border);
+}
+
+.journey-contact-form {
+  width: 100%;
+}
+.journey-email {
+  margin-top: 18px;
+}    
+
+
+/* =========================================================
+   FORM BLOCKS
+========================================================= */
+
+.journey-form-block {
+  width: 100%;
+
+  padding-bottom: 38px;
+  margin-bottom: 38px;
+
+  border-bottom: 1px solid var(--border);
+}
+
+.journey-form-label {
+  display: block;
+
+  margin-bottom: 13px;
+
+  color: var(--gold);
+
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.journey-form-block h3 {
+  margin: 0 0 27px;
+
+  color: var(--forest-deep);
+
+  font-family: var(--serif);
+  font-size: 29px;
+  font-weight: 400;
+
+  line-height: 1.15;
+}
+
+
+/* =========================================================
+   THREE CHOICES
+========================================================= */
+
+.journey-choice-grid {
+  width: 100%;
+
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+
+  gap: 12px;
+}
+
+.journey-choice {
+  width: 100%;
+  min-width: 0;
+  min-height: 160px;
+
+  padding: 21px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  box-sizing: border-box;
+
+  border: 1px solid var(--border);
+
+  background: transparent;
+
+  text-align: left;
+  cursor: pointer;
+
+  transition:
+    background 0.3s ease,
+    border-color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.journey-choice:hover {
+  border-color: var(--gold);
+  transform: translateY(-2px);
+}
+
+.journey-choice.active {
+  background: var(--forest-deep);
+  border-color: var(--forest-deep);
+}
+
+.journey-choice strong {
+  color: var(--forest-deep);
+
+  font-family: var(--serif);
+  font-size: 20px;
+  font-weight: 400;
+
+  line-height: 1.15;
+}
+
+.journey-choice > span {
+  margin-top: 13px;
+
+  color: var(--muted);
+
+  font-family: var(--sans);
+  font-size: 9px;
+  font-weight: 300;
+
+  line-height: 1.7;
+}
+
+.journey-choice.active strong {
+  color: white;
+}
+
+.journey-choice.active > span {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+
+/* =========================================================
+   INPUTS
+========================================================= */
+
+.journey-input-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+
+  gap: 22px;
+}
+
+.journey-field {
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.journey-field label {
+  color: var(--forest);
+
+  font-size: 9px;
+  font-weight: 500;
+
+  letter-spacing: 0.04em;
+}
+
+.journey-field input,
+.journey-field select,
+.journey-field textarea {
+  width: 100%;
+  min-width: 0;
+
+  box-sizing: border-box;
+
+  padding: 14px 15px;
+
+  outline: none;
+
+  border: 1px solid rgba(52, 71, 61, 0.16);
+  border-radius: 0;
+
+  background: rgba(255, 255, 255, 0.72);
+
+  color: var(--charcoal);
+
+  font-family: var(--sans);
+  font-size: 11px;
+}
+
+.journey-field textarea {
+  min-height: 160px;
+  resize: vertical;
+
+  line-height: 1.7;
+}
+
+.journey-field input:focus,
+.journey-field select:focus,
+.journey-field textarea:focus {
+  background: white;
+  border-color: var(--gold);
+}
+
+.journey-child-field {
+  width: min(100%, 300px);
+
+  margin-top: 24px;
+}
+
+
+/* =========================================================
+   CONSENT
+========================================================= */
+
+.journey-consent {
+  display: grid;
+  grid-template-columns: 18px minmax(0, 1fr);
+
+  gap: 12px;
+
+  align-items: start;
+}
+
+.journey-consent input {
+  margin-top: 3px;
+
+  accent-color: var(--forest);
+}
+
+.journey-consent > span {
+  color: var(--muted);
+
+  font-size: 9px;
+  line-height: 1.7;
+}
+
+
+/* =========================================================
+   SEND BUTTON
+========================================================= */
+
+.journey-send {
+  width: 100%;
+  min-height: 55px;
+
+  margin-top: 28px;
+  padding: 0 22px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  border: 1px solid var(--forest);
+
+  background: var(--forest);
+  color: white;
+
+  cursor: pointer;
+
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.journey-send b {
+  color: var(--gold-light);
+
+  font-size: 20px;
+  font-weight: 400;
+}
+
+
+/* =========================================================
+   SUCCESS
+========================================================= */
+
+.journey-success {
+  min-height: 600px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+}
+
+.journey-success-icon {
+  width: 68px;
+  height: 68px;
+
+  margin-bottom: 25px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid var(--gold-light);
+  border-radius: 50%;
+
+  color: var(--gold);
+}
+
+.journey-success > span {
+  color: var(--gold);
+
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.journey-success h2 {
+  margin-top: 18px;
+
+  color: var(--forest-deep);
+
+  font-family: var(--serif);
+  font-size: 47px;
+  font-weight: 400;
+
+  line-height: 1;
+}
+
+.journey-success h2 em {
+  color: var(--gold);
+  font-weight: 400;
+}
+
+.journey-success p {
+  max-width: 470px;
+
+  margin-top: 23px;
+
+  color: var(--muted);
+
+  font-size: 10.5px;
+  line-height: 1.9;
+}
+
+.journey-success button {
+  margin-top: 28px;
+  padding: 9px 0;
+
+  border: 0;
+  border-bottom: 1px solid var(--gold);
+
+  background: transparent;
+
+  color: var(--forest);
+
+  cursor: pointer;
+}
+
+
+/* =========================================================
+   CLOSING
+========================================================= */
+
+.journey-contact-closing {
+  padding: 125px 0 135px;
+
+  background: var(--blush-soft);
+
+  text-align: center;
+}
+
+.journey-contact-closing-inner {
+  width: min(88%, 780px);
+
+  margin: 0 auto;
+}
+
+.journey-contact-closing-inner > span {
+  color: var(--gold);
+
+  font-family: var(--serif);
+  font-size: 15px;
+  font-style: italic;
+}
+
+.journey-contact-closing h2 {
+  margin-top: 21px;
+
+  color: var(--forest-deep);
+
+  font-family: var(--serif);
+  font-size: clamp(48px, 5vw, 70px);
+  font-weight: 400;
+
+  line-height: 1;
+}
+
+.journey-contact-closing h2 em {
+  color: var(--gold);
+  font-weight: 400;
+}
+
+.journey-contact-closing p {
+  max-width: 570px;
+
+  margin: 26px auto 0;
+
+  color: var(--muted);
+
+  font-size: 11px;
+  line-height: 1.9;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1050px) {
+
+  .journey-contact-shell {
+    grid-template-columns: 1fr;
+    gap: 65px;
+  }
+
+  .journey-contact-copy {
+    max-width: 700px;
+  }
+
+  .journey-contact-lead,
+  .journey-contact-text,
+  .journey-contact-points,
+  .journey-direct-contact {
+    max-width: 620px;
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 700px) {
+
+  .journey-contact {
+    padding: 90px 0 100px;
+  }
+
+  .journey-contact-shell {
+    width: 88%;
+
+    gap: 55px;
+  }
+
+  .journey-contact-copy h2 {
+    font-size: 49px;
+  }
+
+  .journey-contact-card {
+    padding: 30px 22px;
+  }
+
+  .journey-choice-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .journey-choice {
+    min-height: auto;
+  }
+
+  .journey-input-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .journey-contact-closing {
+    padding: 95px 0 105px;
+  }
+
+}
+
+/* =========================================================
+   CONTACT FORM — BACKEND STATES
+========================================================= */
+
+.journey-form-error {
+  margin-top: 22px;
+  padding: 13px 15px;
+
+  border: 1px solid rgba(150, 70, 70, 0.22);
+
+  background: rgba(150, 70, 70, 0.06);
+
+  color: #884d4d;
+
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+.journey-send:disabled {
+  opacity: 0.65;
+  cursor: wait;
+  transform: none;
+}

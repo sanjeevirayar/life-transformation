@@ -1,0 +1,718 @@
+/* =========================================================
+   WOMEN INTRO
+========================================================= */
+
+.women-intro {
+  padding: 125px 0 135px;
+
+  background: var(--ivory-light);
+}
+
+.women-intro-inner {
+  width: min(88%, 1180px);
+
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+
+  gap: clamp(60px, 9vw, 130px);
+}
+
+.women-intro-heading h2 {
+  color: var(--forest-deep);
+
+  font-family: var(--serif);
+  font-size: clamp(46px, 5vw, 72px);
+  font-weight: 400;
+
+  line-height: 0.98;
+}
+
+.women-intro-heading h2 em {
+  color: var(--gold);
+
+  font-weight: 400;
+}
+
+.women-intro-copy {
+  padding-top: 38px;
+}
+
+.women-intro-copy p {
+  max-width: 570px;
+
+  color: var(--muted);
+
+  font-size: 12px;
+
+  line-height: 1.95;
+}
+
+.women-intro-copy p + p {
+  margin-top: 22px;
+}
+
+.women-lead {
+  color: var(--forest) !important;
+
+  font-family: var(--serif);
+  font-size: 22px !important;
+
+  line-height: 1.45 !important;
+}
+
+
+/* =========================================================
+   WOMEN EXPERIENCES
+========================================================= */
+
+.women-experiences {
+  padding: 135px 0 145px;
+
+  background: var(--forest-deep);
+}
+
+.women-experiences-inner {
+  width: min(88%, 1180px);
+
+  margin: 0 auto;
+}
+
+.women-experiences-heading {
+  max-width: 720px;
+
+  margin-bottom: 65px;
+}
+
+.women-experiences-heading h2 {
+  color: white;
+
+  font-family: var(--serif);
+  font-size: clamp(48px, 5.3vw, 75px);
+  font-weight: 400;
+
+  line-height: 0.98;
+}
+
+.women-experiences-heading h2 em {
+  color: var(--gold-light);
+
+  font-weight: 400;
+}
+
+.women-experiences-heading > p {
+  max-width: 570px;
+
+  margin-top: 25px;
+
+  color: rgba(255, 255, 255, 0.56);
+
+  font-size: 12px;
+
+  line-height: 1.9;
+}
+
+.women-experience-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.women-experience-grid article {
+  min-height: 280px;
+
+  padding: 30px;
+
+  border-right: 1px solid rgba(255, 255, 255, 0.14);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.women-experience-grid article:nth-child(3n + 1) {
+  border-left: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.women-experience-grid span {
+  color: rgba(255, 255, 255, 0.35);
+
+  font-size: 8px;
+
+  letter-spacing: 0.17em;
+}
+
+.women-experience-grid h3 {
+  margin-top: 36px;
+
+  color: white;
+
+  font-family: var(--serif);
+  font-size: 27px;
+  font-weight: 400;
+}
+
+.women-experience-grid p {
+  margin-top: 14px;
+
+  color: rgba(255, 255, 255, 0.55);
+
+  font-size: 10.5px;
+
+  line-height: 1.9;
+}
+
+
+/* =========================================================
+   WOMEN JOURNEY
+========================================================= */
+
+.women-journey {
+  padding: 140px 0 145px;
+
+  background: #faf6ef;
+}
+
+.women-journey-inner {
+  width: min(88%, 1180px);
+
+  margin: 0 auto;
+}
+
+.women-journey-heading {
+  max-width: 720px;
+}
+
+.women-journey-heading h2 {
+  color: var(--forest-deep);
+
+  font-family: var(--serif);
+  font-size: clamp(50px, 5.4vw, 76px);
+  font-weight: 400;
+
+  line-height: 0.95;
+}
+
+.women-journey-heading h2 em {
+  color: var(--gold);
+
+  font-weight: 400;
+}
+
+.women-journey-steps {
+  margin-top: 68px;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.women-journey-steps article {
+  padding: 32px;
+
+  border-right: 1px solid var(--border);
+}
+
+.women-journey-steps article:first-child {
+  border-left: 1px solid var(--border);
+}
+
+.women-step-number {
+  color: var(--gold);
+
+  font-size: 8px;
+
+  letter-spacing: 0.16em;
+}
+
+.women-journey-steps h3 {
+  margin-top: 30px;
+
+  color: var(--forest-deep);
+
+  font-family: var(--serif);
+  font-size: 29px;
+  font-weight: 400;
+}
+
+.women-journey-steps p {
+  margin-top: 14px;
+
+  color: var(--muted);
+
+  font-size: 10.5px;
+
+  line-height: 1.9;
+}
+
+
+/* =========================================================
+   WOMEN PRACTICES
+========================================================= */
+
+.women-practices {
+  padding: 130px 0 140px;
+
+  background: var(--blush-soft);
+}
+
+.women-practices-inner {
+  width: min(88%, 1180px);
+
+  margin: 0 auto;
+}
+
+.women-practices-heading {
+  max-width: 720px;
+}
+
+.women-practices-heading h2 {
+  color: var(--forest-deep);
+
+  font-family: var(--serif);
+  font-size: clamp(48px, 5vw, 70px);
+  font-weight: 400;
+
+  line-height: 0.98;
+}
+
+.women-practices-heading h2 em {
+  color: var(--gold);
+
+  font-weight: 400;
+}
+
+.women-practices-heading > p {
+  max-width: 580px;
+
+  margin-top: 25px;
+
+  color: var(--muted);
+
+  font-size: 12px;
+
+  line-height: 1.9;
+}
+
+.women-practice-list {
+  margin-top: 60px;
+
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.women-practice-list div {
+  display: grid;
+  grid-template-columns: 60px 1fr;
+
+  align-items: center;
+
+  padding: 22px 0;
+
+  border-bottom: 1px solid rgba(52, 71, 61, 0.12);
+}
+
+.women-practice-list div:nth-child(odd) {
+  padding-right: 35px;
+}
+
+.women-practice-list div:nth-child(even) {
+  padding-left: 35px;
+
+  border-left: 1px solid rgba(52, 71, 61, 0.12);
+}
+
+.women-practice-list span {
+  color: var(--gold);
+
+  font-size: 8px;
+
+  letter-spacing: 0.15em;
+}
+
+.women-practice-list strong {
+  color: var(--forest);
+
+  font-family: var(--serif);
+  font-size: 21px;
+  font-weight: 400;
+}
+
+
+/* =========================================================
+   RETURN TO SELF
+========================================================= */
+
+.women-return {
+  padding: 130px 0 140px;
+
+  background: var(--ivory-light);
+
+  text-align: center;
+}
+
+.women-return-inner {
+  width: min(88%, 870px);
+
+  margin: 0 auto;
+}
+
+.women-return-label {
+  color: var(--gold);
+
+  font-size: 8px;
+  font-weight: 600;
+
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.women-return h2 {
+  margin-top: 22px;
+
+  color: var(--forest-deep);
+
+  font-family: var(--serif);
+  font-size: clamp(48px, 5.2vw, 72px);
+  font-weight: 400;
+
+  line-height: 0.98;
+}
+
+.women-return h2 em {
+  color: var(--gold);
+
+  font-weight: 400;
+}
+
+.women-return > .women-return-inner > p {
+  max-width: 630px;
+
+  margin: 27px auto 0;
+
+  color: var(--muted);
+
+  font-size: 12px;
+
+  line-height: 1.9;
+}
+
+.women-return-message {
+  width: min(100%, 500px);
+
+  margin: 48px auto 0;
+
+  display: flex;
+  align-items: center;
+
+  gap: 16px;
+}
+
+.women-return-message span {
+  flex: 1;
+
+  height: 1px;
+
+  background: var(--gold-light);
+}
+
+.women-return-message p {
+  flex-shrink: 0;
+
+  color: var(--forest);
+
+  font-family: var(--serif);
+  font-size: 16px;
+  font-style: italic;
+}
+
+
+/* =========================================================
+   WOMEN PROGRAM OPTIONS
+========================================================= */
+
+.women-program-options {
+  padding: 130px 0 140px;
+
+  background: #f5efe6;
+}
+
+.women-program-options-inner {
+  width: min(88%, 1180px);
+
+  margin: 0 auto;
+}
+
+.women-program-options-heading {
+  max-width: 700px;
+}
+
+.women-program-options-heading h2 {
+  color: var(--forest-deep);
+
+  font-family: var(--serif);
+  font-size: clamp(48px, 5vw, 70px);
+  font-weight: 400;
+
+  line-height: 0.98;
+}
+
+.women-program-options-heading h2 em {
+  color: var(--gold);
+
+  font-weight: 400;
+}
+
+.women-program-grid {
+  margin-top: 58px;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.women-program-card {
+  position: relative;
+
+  min-height: 300px;
+
+  padding: 30px;
+
+  border-right: 1px solid var(--border);
+
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+.women-program-card:first-child {
+  border-left: 1px solid var(--border);
+}
+
+.women-program-card:hover {
+  background: rgba(255, 255, 255, 0.55);
+
+  transform: translateY(-4px);
+}
+
+.women-program-card > span {
+  color: var(--gold);
+
+  font-size: 8px;
+  font-weight: 600;
+
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+}
+
+.women-program-card h3 {
+  margin-top: 30px;
+
+  color: var(--forest-deep);
+
+  font-family: var(--serif);
+  font-size: 30px;
+  font-weight: 400;
+}
+
+.women-program-card p {
+  margin-top: 14px;
+
+  color: var(--muted);
+
+  font-size: 10px;
+
+  line-height: 1.8;
+}
+
+.women-program-card i {
+  position: absolute;
+
+  right: 28px;
+  bottom: 28px;
+
+  color: var(--gold);
+
+  font-size: 20px;
+  font-style: normal;
+
+  transition: transform 0.3s ease;
+}
+
+.women-program-card:hover i {
+  transform: translateX(6px);
+}
+
+.women-program-personal {
+  background: var(--forest-deep);
+}
+
+.women-program-personal h3 {
+  color: white;
+}
+
+.women-program-personal p {
+  color: rgba(255, 255, 255, 0.55);
+}
+
+
+/* =========================================================
+   WOMEN CTA
+========================================================= */
+
+.women-cta {
+  padding: 125px 0 135px;
+
+  background: var(--forest-deep);
+
+  text-align: center;
+}
+
+.women-cta-inner {
+  width: min(88%, 780px);
+
+  margin: 0 auto;
+}
+
+.women-cta-inner > span {
+  color: var(--gold-light);
+
+  font-size: 8px;
+  font-weight: 600;
+
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.women-cta h2 {
+  margin-top: 20px;
+
+  color: white;
+
+  font-family: var(--serif);
+  font-size: clamp(48px, 5.2vw, 71px);
+  font-weight: 400;
+
+  line-height: 1;
+}
+
+.women-cta h2 em {
+  color: var(--gold-light);
+
+  font-weight: 400;
+}
+
+.women-cta p {
+  max-width: 580px;
+
+  margin: 25px auto 36px;
+
+  color: rgba(255, 255, 255, 0.58);
+
+  font-size: 11px;
+
+  line-height: 1.9;
+}
+
+.women-cta .final-primary-button {
+  background: var(--gold-light);
+
+  border-color: var(--gold-light);
+
+  color: var(--forest-deep);
+}
+
+.women-cta .final-primary-button:hover {
+  background: white;
+
+  border-color: white;
+}
+
+
+/* =========================================================
+   WOMEN RESPONSIVE
+========================================================= */
+
+@media (max-width: 950px) {
+
+  .women-intro-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .women-intro-copy {
+    padding-top: 0;
+  }
+
+  .women-experience-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .women-experience-grid article:nth-child(3n + 1) {
+    border-left: none;
+  }
+
+  .women-experience-grid article:nth-child(odd) {
+    border-left: 1px solid rgba(255, 255, 255, 0.14);
+  }
+
+  .women-journey-steps,
+  .women-program-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .women-journey-steps article:nth-child(3),
+  .women-journey-steps article:nth-child(4),
+  .women-program-card:nth-child(3),
+  .women-program-card:nth-child(4) {
+    border-top: 1px solid var(--border);
+  }
+
+}
+
+
+@media (max-width: 650px) {
+
+  .women-intro,
+  .women-experiences,
+  .women-journey,
+  .women-practices,
+  .women-return,
+  .women-program-options,
+  .women-cta {
+    padding: 95px 0 105px;
+  }
+
+  .women-experience-grid,
+  .women-journey-steps,
+  .women-program-grid,
+  .women-practice-list {
+    grid-template-columns: 1fr;
+  }
+
+  .women-experience-grid article {
+    border-left: 1px solid rgba(255, 255, 255, 0.14) !important;
+  }
+
+  .women-journey-steps article,
+  .women-program-card {
+    border-left: 1px solid var(--border);
+  }
+
+  .women-journey-steps article:not(:first-child),
+  .women-program-card:not(:first-child) {
+    border-top: 1px solid var(--border);
+  }
+
+  .women-practice-list div:nth-child(odd),
+  .women-practice-list div:nth-child(even) {
+    padding-left: 0;
+    padding-right: 0;
+
+    border-left: none;
+  }
+
+}
+

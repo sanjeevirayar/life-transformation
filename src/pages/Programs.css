@@ -1,0 +1,656 @@
+/* =========================================================
+   PROGRAMS PAGE INTRO
+========================================================= */
+
+.programs-page-intro {
+  padding: 125px 0 135px;
+
+  background: var(--ivory-light);
+}
+
+.programs-page-intro-inner {
+  width: min(88%, 1180px);
+
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+
+  gap: clamp(60px, 9vw, 130px);
+}
+
+.programs-page-intro-heading h2 {
+  color: var(--forest-deep);
+
+  font-family: var(--serif);
+  font-size: clamp(46px, 5vw, 72px);
+  font-weight: 400;
+
+  line-height: 0.98;
+}
+
+.programs-page-intro-heading h2 em {
+  color: var(--gold);
+
+  font-weight: 400;
+}
+
+.programs-page-intro-copy {
+  padding-top: 38px;
+}
+
+.programs-page-intro-copy p {
+  max-width: 570px;
+
+  color: var(--muted);
+
+  font-size: 12px;
+
+  line-height: 1.95;
+}
+
+.programs-page-intro-copy p + p {
+  margin-top: 22px;
+}
+
+.programs-page-lead {
+  color: var(--forest) !important;
+
+  font-family: var(--serif);
+  font-size: 22px !important;
+
+  line-height: 1.45 !important;
+}
+
+
+/* =========================================================
+   PROGRAM DETAIL SECTIONS
+========================================================= */
+
+.program-detail {
+  padding: 105px 0;
+}
+
+.program-detail-light {
+  background: #faf7f1;
+}
+
+.program-detail-blush {
+  background: var(--blush-soft);
+}
+
+.program-detail-dark {
+  background: var(--forest-deep);
+
+  color: white;
+}
+
+.program-detail-inner {
+  width: min(88%, 1180px);
+
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 120px 1fr 0.85fr;
+
+  gap: clamp(35px, 6vw, 80px);
+
+  align-items: start;
+}
+
+
+/* META */
+
+.program-detail-meta {
+  display: flex;
+  flex-direction: column;
+
+  gap: 12px;
+}
+
+.program-detail-number {
+  color: #aaa69d;
+
+  font-size: 8px;
+
+  letter-spacing: 0.18em;
+}
+
+.program-detail-duration {
+  color: var(--gold);
+
+  font-family: var(--serif);
+  font-size: 20px;
+  font-style: italic;
+}
+
+
+/* MAIN */
+
+.program-detail-label {
+  color: var(--gold);
+
+  font-size: 8px;
+  font-weight: 600;
+
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.program-detail-main h2 {
+  margin-top: 10px;
+
+  color: var(--forest-deep);
+
+  font-family: var(--serif);
+  font-size: clamp(54px, 5vw, 76px);
+  font-weight: 400;
+
+  line-height: 0.95;
+}
+
+.program-detail-tagline {
+  margin-top: 15px;
+
+  color: var(--gold);
+
+  font-family: var(--serif);
+  font-size: 18px;
+  font-style: italic;
+}
+
+.program-detail-description {
+  max-width: 500px;
+
+  margin-top: 25px;
+
+  color: var(--muted);
+
+  font-size: 11px;
+
+  line-height: 1.95;
+}
+
+
+/* SIDE */
+
+.program-side-title {
+  display: block;
+
+  margin-bottom: 23px;
+
+  color: var(--gold);
+
+  font-size: 8px;
+  font-weight: 600;
+
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.program-detail-side ul {
+  list-style: none;
+}
+
+.program-detail-side li {
+  position: relative;
+
+  padding: 12px 0 12px 18px;
+
+  border-bottom: 1px solid var(--border);
+
+  color: var(--muted);
+
+  font-size: 11px;
+}
+
+.program-detail-side li::before {
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+  top: 50%;
+
+  width: 5px;
+  height: 5px;
+
+  transform: translateY(-50%);
+
+  border-radius: 50%;
+
+  background: var(--gold);
+}
+
+
+/* =========================================================
+   DARK PROGRAM OVERRIDES
+========================================================= */
+
+.program-detail-dark .program-detail-number {
+  color: rgba(255, 255, 255, 0.35);
+}
+
+.program-detail-dark .program-detail-duration,
+.program-detail-dark .program-detail-label,
+.program-detail-dark .program-detail-tagline,
+.program-detail-dark .program-side-title {
+  color: var(--gold-light);
+}
+
+.program-detail-dark .program-detail-main h2 {
+  color: white;
+}
+
+.program-detail-dark .program-detail-description {
+  color: rgba(255, 255, 255, 0.58);
+}
+
+
+/* =========================================================
+   PHASE STACK
+========================================================= */
+
+.program-phase-stack {
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.program-phase-stack > div {
+  padding: 22px 0;
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.program-phase-stack span {
+  display: block;
+
+  color: rgba(255, 255, 255, 0.4);
+
+  font-size: 7px;
+
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.program-phase-stack strong {
+  display: block;
+
+  margin-top: 7px;
+
+  color: white;
+
+  font-family: var(--serif);
+  font-size: 22px;
+  font-weight: 400;
+}
+
+.program-phase-stack p {
+  margin-top: 7px;
+
+  color: rgba(255, 255, 255, 0.55);
+
+  font-size: 10px;
+
+  line-height: 1.8;
+}
+
+
+/* =========================================================
+   PERSONAL JOURNEY PAGE
+========================================================= */
+
+.personal-journey-page {
+  padding: 135px 0 145px;
+
+  background: #fdfaf5;
+}
+
+.personal-journey-page-inner {
+  width: min(88%, 1180px);
+
+  margin: 0 auto;
+}
+
+.personal-journey-heading {
+  max-width: 760px;
+}
+
+.personal-journey-number {
+  display: block;
+
+  margin-bottom: 22px;
+
+  color: #aaa69d;
+
+  font-size: 8px;
+
+  letter-spacing: 0.18em;
+}
+
+.personal-journey-heading h2 {
+  color: var(--forest-deep);
+
+  font-family: var(--serif);
+  font-size: clamp(49px, 5.3vw, 75px);
+  font-weight: 400;
+
+  line-height: 0.98;
+}
+
+.personal-journey-heading h2 em {
+  color: var(--gold);
+
+  font-weight: 400;
+}
+
+.personal-journey-heading > p {
+  max-width: 610px;
+
+  margin-top: 28px;
+
+  color: var(--muted);
+
+  font-size: 12px;
+
+  line-height: 1.9;
+}
+
+
+/* FLOW */
+
+.personal-journey-flow {
+  margin-top: 65px;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.personal-journey-flow > div {
+  padding: 30px;
+
+  border-right: 1px solid var(--border);
+}
+
+.personal-journey-flow > div:first-child {
+  border-left: 1px solid var(--border);
+}
+
+.personal-journey-flow span {
+  color: var(--gold);
+
+  font-size: 8px;
+  letter-spacing: 0.16em;
+}
+
+.personal-journey-flow h3 {
+  margin-top: 28px;
+
+  color: var(--forest-deep);
+
+  font-family: var(--serif);
+  font-size: 27px;
+  font-weight: 400;
+}
+
+.personal-journey-flow p {
+  margin-top: 12px;
+
+  color: var(--muted);
+
+  font-size: 10px;
+
+  line-height: 1.85;
+}
+
+
+/* =========================================================
+   METHODS
+========================================================= */
+
+.program-methods {
+  padding: 125px 0 135px;
+
+  background: #f5efe6;
+}
+
+.program-methods-inner {
+  width: min(88%, 1180px);
+
+  margin: 0 auto;
+}
+
+.program-methods-heading {
+  max-width: 700px;
+}
+
+.program-methods-heading h2 {
+  color: var(--forest-deep);
+
+  font-family: var(--serif);
+  font-size: clamp(47px, 5vw, 70px);
+  font-weight: 400;
+
+  line-height: 0.98;
+}
+
+.program-methods-heading h2 em {
+  color: var(--gold);
+
+  font-weight: 400;
+}
+
+.program-methods-grid {
+  margin-top: 55px;
+
+  display: flex;
+  flex-wrap: wrap;
+
+  gap: 12px;
+}
+
+.program-methods-grid span {
+  padding: 13px 16px;
+
+  background: rgba(255, 255, 255, 0.5);
+  border: 1px solid rgba(179, 151, 92, 0.23);
+
+  color: var(--forest);
+
+  font-size: 9px;
+  font-weight: 500;
+
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+
+/* =========================================================
+   PROGRAM NOTE
+========================================================= */
+
+.program-note-section {
+  padding: 120px 0;
+
+  background: var(--blush-soft);
+
+  text-align: center;
+}
+
+.program-note-inner {
+  width: min(88%, 850px);
+
+  margin: 0 auto;
+}
+
+.program-note-label {
+  color: var(--gold);
+
+  font-size: 8px;
+  font-weight: 600;
+
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.program-note-inner h2 {
+  margin-top: 20px;
+
+  color: var(--forest-deep);
+
+  font-family: var(--serif);
+  font-size: clamp(43px, 4.8vw, 66px);
+  font-weight: 400;
+
+  line-height: 1;
+}
+
+.program-note-inner h2 em {
+  color: var(--gold);
+
+  font-weight: 400;
+}
+
+.program-note-inner p {
+  max-width: 650px;
+
+  margin: 28px auto 0;
+
+  color: var(--muted);
+
+  font-size: 12px;
+
+  line-height: 1.9;
+}
+
+
+/* =========================================================
+   PROGRAM CTA
+========================================================= */
+
+.programs-page-cta {
+  padding: 125px 0 135px;
+
+  background: var(--ivory-light);
+
+  text-align: center;
+}
+
+.programs-page-cta-inner {
+  width: min(88%, 760px);
+
+  margin: 0 auto;
+}
+
+.programs-page-cta-inner > span {
+  color: var(--gold);
+
+  font-size: 8px;
+  font-weight: 600;
+
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.programs-page-cta-inner h2 {
+  margin-top: 18px;
+
+  color: var(--forest-deep);
+
+  font-family: var(--serif);
+  font-size: clamp(48px, 5vw, 68px);
+  font-weight: 400;
+}
+
+.programs-page-cta-inner p {
+  max-width: 560px;
+
+  margin: 23px auto 37px;
+
+  color: var(--muted);
+
+  font-size: 11px;
+
+  line-height: 1.9;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 950px) {
+
+  .programs-page-intro-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .programs-page-intro-copy {
+    padding-top: 0;
+  }
+
+  .program-detail-inner {
+    grid-template-columns: 90px 1fr;
+
+    gap: 35px;
+  }
+
+  .program-detail-side {
+    grid-column: 2;
+  }
+
+  .personal-journey-flow {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .personal-journey-flow > div:nth-child(3),
+  .personal-journey-flow > div:nth-child(4) {
+    border-top: 1px solid var(--border);
+  }
+
+}
+
+
+@media (max-width: 650px) {
+
+  .programs-page-intro,
+  .personal-journey-page,
+  .program-methods,
+  .program-note-section,
+  .programs-page-cta {
+    padding: 95px 0 105px;
+  }
+
+  .program-detail {
+    padding: 85px 0;
+  }
+
+  .program-detail-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .program-detail-side {
+    grid-column: auto;
+  }
+
+  .program-detail-meta {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .personal-journey-flow {
+    grid-template-columns: 1fr;
+  }
+
+  .personal-journey-flow > div {
+    border-left: 1px solid var(--border);
+  }
+
+  .personal-journey-flow > div:not(:first-child) {
+    border-top: 1px solid var(--border);
+  }
+
+}
+

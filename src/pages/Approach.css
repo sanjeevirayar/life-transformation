@@ -1,0 +1,992 @@
+/* =========================================================
+   APPROACH INTRO
+========================================================= */
+
+.approach-intro {
+  padding: 125px 0 135px;
+
+  background: var(--ivory-light);
+}
+
+.approach-intro-inner {
+  width: min(88%, 1180px);
+
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+
+  gap: clamp(60px, 9vw, 130px);
+}
+
+.approach-kicker {
+  display: flex;
+  align-items: center;
+
+  gap: 14px;
+
+  margin-bottom: 23px;
+
+  color: var(--gold);
+
+  font-size: 9px;
+  font-weight: 600;
+
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.approach-kicker span {
+  width: 38px;
+  height: 1px;
+
+  background: currentColor;
+}
+
+.approach-intro-heading h2,
+.approach-paths-heading h2,
+.supporting-practices-heading h2 {
+  color: var(--forest-deep);
+
+  font-family: var(--serif);
+  font-size: clamp(46px, 5vw, 72px);
+  font-weight: 400;
+
+  line-height: 0.98;
+  letter-spacing: -0.03em;
+}
+
+.approach-intro-heading h2 em,
+.approach-paths-heading h2 em,
+.supporting-practices-heading h2 em {
+  color: var(--gold);
+
+  font-weight: 400;
+}
+
+.approach-intro-copy {
+  padding-top: 38px;
+}
+
+.approach-intro-copy p {
+  max-width: 570px;
+
+  color: var(--muted);
+
+  font-size: 12px;
+  font-weight: 300;
+
+  line-height: 1.95;
+}
+
+.approach-intro-copy p + p {
+  margin-top: 23px;
+}
+
+.approach-intro-copy .approach-lead {
+  color: var(--forest);
+
+  font-family: var(--serif);
+  font-size: 22px;
+
+  line-height: 1.45;
+}
+
+
+/* =========================================================
+   FOUR DIMENSIONS
+========================================================= */
+
+.approach-dimensions {
+  padding: 135px 0 145px;
+
+  background: var(--forest-deep);
+}
+
+.approach-dimensions-inner {
+  width: min(88%, 1280px);
+
+  margin: 0 auto;
+}
+
+.approach-section-heading {
+  max-width: 720px;
+
+  margin-bottom: 70px;
+}
+
+.approach-kicker.light {
+  color: var(--gold-light);
+}
+
+.approach-section-heading h2 {
+  color: white;
+
+  font-family: var(--serif);
+  font-size: clamp(49px, 5.5vw, 78px);
+  font-weight: 400;
+
+  line-height: 0.98;
+}
+
+.approach-section-heading h2 em {
+  color: var(--gold-light);
+
+  font-weight: 400;
+}
+
+.approach-section-heading > p {
+  max-width: 620px;
+
+  margin-top: 27px;
+
+  color: rgba(255, 255, 255, 0.58);
+
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+.approach-dimension-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.approach-dimension-card {
+  padding: 38px 30px 42px;
+
+  border-right: 1px solid rgba(255, 255, 255, 0.13);
+}
+
+.approach-dimension-card:first-child {
+  border-left: 1px solid rgba(255, 255, 255, 0.13);
+}
+
+.dimension-number {
+  display: block;
+
+  color: rgba(255, 255, 255, 0.35);
+
+  font-size: 8px;
+  font-weight: 600;
+
+  letter-spacing: 0.18em;
+}
+
+.dimension-icon {
+  width: 50px;
+  height: 50px;
+
+  margin: 38px 0 27px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid rgba(213, 194, 153, 0.45);
+  border-radius: 50%;
+
+  color: var(--gold-light);
+
+  font-size: 22px;
+}
+
+.approach-dimension-card h3 {
+  color: white;
+
+  font-family: var(--serif);
+  font-size: 34px;
+  font-weight: 400;
+}
+
+.approach-dimension-card > p {
+  min-height: 135px;
+
+  margin-top: 17px;
+
+  color: rgba(255, 255, 255, 0.57);
+
+  font-size: 10.5px;
+
+  line-height: 1.9;
+}
+
+.dimension-list {
+  display: flex;
+  flex-wrap: wrap;
+
+  gap: 7px;
+
+  margin-top: 25px;
+}
+
+.dimension-list span {
+  padding: 7px 9px;
+
+  border: 1px solid rgba(213, 194, 153, 0.2);
+
+  color: rgba(255, 255, 255, 0.7);
+
+  font-size: 7.5px;
+
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+
+/* =========================================================
+   SHIVA + KRISHNA INSPIRED APPROACH
+========================================================= */
+
+.sacred-approach {
+  padding: 140px 0 150px;
+
+  background: #faf6ef;
+}
+
+.sacred-approach-inner {
+  width: min(88%, 1180px);
+
+  margin: 0 auto;
+}
+
+
+/* =========================================================
+   HEADING
+========================================================= */
+
+.sacred-approach-header {
+  max-width: 790px;
+
+  margin-bottom: 75px;
+}
+
+.sacred-approach-header h2 {
+  color: var(--forest-deep);
+
+  font-family: var(--serif);
+  font-size: clamp(50px, 5.5vw, 78px);
+  font-weight: 400;
+
+  line-height: 0.98;
+  letter-spacing: -0.03em;
+}
+
+.sacred-approach-header h2 em {
+  color: var(--gold);
+
+  font-weight: 400;
+}
+
+.sacred-approach-header > p {
+  max-width: 680px;
+
+  margin-top: 30px;
+
+  color: var(--muted);
+
+  font-size: 12px;
+  font-weight: 300;
+
+  line-height: 1.95;
+}
+
+
+/* =========================================================
+   DUALITY
+========================================================= */
+
+.sacred-duality {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+
+/* =========================================================
+   SHARED CARD
+========================================================= */
+
+.sacred-path {
+  position: relative;
+
+  min-height: 650px;
+
+  padding: 48px 48px 52px;
+}
+
+.sacred-path-number {
+  display: block;
+
+  margin-bottom: 55px;
+
+  font-size: 8px;
+  font-weight: 600;
+
+  letter-spacing: 0.2em;
+}
+
+
+/* =========================================================
+   SHIVA
+========================================================= */
+
+.sacred-path-shiva {
+  background: var(--forest-deep);
+
+  color: white;
+}
+
+.sacred-path-shiva .sacred-path-number {
+  color: rgba(255, 255, 255, 0.35);
+}
+
+.sacred-path-shiva .sacred-symbol {
+  border-color: rgba(213, 194, 153, 0.45);
+
+  color: var(--gold-light);
+}
+
+.sacred-path-shiva .sacred-small-title {
+  color: var(--gold-light);
+}
+
+.sacred-path-shiva h3 {
+  color: white;
+}
+
+.sacred-path-shiva h3 em {
+  color: var(--gold-light);
+}
+
+.sacred-path-shiva > p {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.sacred-path-shiva .sacred-practices span {
+  color: rgba(255, 255, 255, 0.72);
+
+  border-color: rgba(213, 194, 153, 0.22);
+}
+
+
+/* =========================================================
+   KRISHNA
+========================================================= */
+
+.sacred-path-krishna {
+  background: var(--blush-soft);
+
+  color: var(--forest-deep);
+}
+
+.sacred-path-krishna .sacred-path-number {
+  color: rgba(52, 71, 61, 0.38);
+}
+
+.sacred-path-krishna .sacred-symbol {
+  border-color: rgba(179, 151, 92, 0.42);
+
+  color: var(--gold);
+}
+
+.sacred-path-krishna .sacred-small-title {
+  color: var(--gold);
+}
+
+.sacred-path-krishna h3 {
+  color: var(--forest-deep);
+}
+
+.sacred-path-krishna h3 em {
+  color: var(--gold);
+}
+
+.sacred-path-krishna > p {
+  color: var(--muted);
+}
+
+.sacred-path-krishna .sacred-practices span {
+  color: var(--forest);
+
+  border-color: rgba(179, 151, 92, 0.27);
+}
+
+
+/* =========================================================
+   SYMBOL
+========================================================= */
+
+.sacred-symbol {
+  width: 62px;
+  height: 62px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-bottom: 30px;
+
+  border: 1px solid;
+  border-radius: 50%;
+
+  font-family: var(--serif);
+  font-size: 28px;
+}
+
+
+/* =========================================================
+   TITLES
+========================================================= */
+
+.sacred-small-title {
+  display: block;
+
+  margin-bottom: 14px;
+
+  font-size: 8px;
+  font-weight: 600;
+
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.sacred-path h3 {
+  font-family: var(--serif);
+  font-size: clamp(46px, 4.3vw, 63px);
+  font-weight: 400;
+
+  line-height: 0.95;
+}
+
+.sacred-path h3 em {
+  font-weight: 400;
+}
+
+.sacred-path > p {
+  max-width: 450px;
+
+  margin-top: 28px;
+
+  font-size: 11px;
+  font-weight: 300;
+
+  line-height: 1.95;
+}
+
+
+/* =========================================================
+   PRACTICES
+========================================================= */
+
+.sacred-practices {
+  display: flex;
+  flex-wrap: wrap;
+
+  gap: 8px;
+
+  margin-top: 38px;
+}
+
+.sacred-practices span {
+  padding: 8px 11px;
+
+  border: 1px solid;
+
+  font-size: 7.5px;
+  font-weight: 500;
+
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+
+/* =========================================================
+   RETURN WITHIN
+========================================================= */
+
+.return-within {
+  width: min(100%, 860px);
+
+  margin: 100px auto 0;
+
+  text-align: center;
+}
+
+.return-within-label {
+  color: var(--gold);
+
+  font-size: 8px;
+  font-weight: 600;
+
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+}
+
+.return-within h3 {
+  margin-top: 20px;
+
+  color: var(--forest-deep);
+
+  font-family: var(--serif);
+  font-size: clamp(44px, 4.8vw, 67px);
+  font-weight: 400;
+
+  line-height: 0.98;
+}
+
+.return-within h3 em {
+  color: var(--gold);
+
+  font-weight: 400;
+}
+
+.return-within > p {
+  max-width: 650px;
+
+  margin: 27px auto 0;
+
+  color: var(--muted);
+
+  font-size: 12px;
+  font-weight: 300;
+
+  line-height: 1.95;
+}
+
+
+/* =========================================================
+   SMALL PHILOSOPHY LINE
+========================================================= */
+
+.return-within-line {
+  width: min(100%, 580px);
+
+  margin: 48px auto 0;
+
+  display: flex;
+  align-items: center;
+
+  gap: 17px;
+}
+
+.return-within-line > span {
+  flex: 1;
+
+  height: 1px;
+
+  background: var(--gold-light);
+}
+
+.return-within-line p {
+  flex-shrink: 0;
+
+  color: var(--forest);
+
+  font-family: var(--serif);
+  font-size: 15px;
+  font-style: italic;
+}
+
+.return-within-line b {
+  margin: 0 5px;
+
+  color: var(--gold);
+
+  font-weight: 400;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 800px) {
+
+  .sacred-duality {
+    grid-template-columns: 1fr;
+  }
+
+  .sacred-path {
+    min-height: auto;
+  }
+
+}
+
+
+@media (max-width: 600px) {
+
+  .sacred-approach {
+    padding: 100px 0 110px;
+  }
+
+  .sacred-path {
+    padding: 38px 27px 42px;
+  }
+
+  .sacred-path-number {
+    margin-bottom: 38px;
+  }
+
+  .return-within {
+    margin-top: 75px;
+  }
+
+  .return-within-line {
+    align-items: center;
+
+    gap: 10px;
+  }
+
+  .return-within-line p {
+    max-width: 230px;
+
+    font-size: 13px;
+  }
+
+}
+
+/* =========================================================
+   SUPPORTING PRACTICES
+========================================================= */
+
+.supporting-practices {
+  padding: 135px 0 145px;
+
+  background: var(--ivory-light);
+}
+
+.supporting-practices-inner {
+  width: min(88%, 1180px);
+
+  margin: 0 auto;
+}
+
+.supporting-practices-heading {
+  max-width: 700px;
+
+  margin-bottom: 70px;
+}
+
+.practice-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 18px;
+}
+
+.practice-card {
+  min-height: 255px;
+
+  padding: 30px;
+
+  background: #faf7f1;
+
+  border: 1px solid var(--border);
+}
+
+.practice-card > span {
+  color: var(--gold);
+
+  font-size: 8px;
+
+  letter-spacing: 0.17em;
+}
+
+.practice-card h3 {
+  margin-top: 30px;
+
+  color: var(--forest-deep);
+
+  font-family: var(--serif);
+  font-size: 27px;
+  font-weight: 400;
+}
+
+.practice-card p {
+  margin-top: 14px;
+
+  color: var(--muted);
+
+  font-size: 10.5px;
+
+  line-height: 1.9;
+}
+
+
+/* =========================================================
+   BHAGAVAD GITA
+========================================================= */
+
+.gita-section {
+  padding: 115px 0;
+
+  background: var(--blush-soft);
+}
+
+.gita-section-inner {
+  width: min(88%, 1050px);
+
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 150px 1fr;
+
+  gap: 60px;
+
+  align-items: center;
+}
+
+.gita-symbol {
+  width: 130px;
+  height: 130px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid rgba(179, 151, 92, 0.4);
+  border-radius: 50%;
+
+  color: var(--gold);
+
+  font-family: var(--serif);
+  font-size: 47px;
+}
+
+.gita-label {
+  color: var(--gold);
+
+  font-size: 8px;
+  font-weight: 600;
+
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.gita-content h2 {
+  margin-top: 12px;
+
+  color: var(--forest-deep);
+
+  font-family: var(--serif);
+  font-size: clamp(43px, 4.7vw, 65px);
+  font-weight: 400;
+
+  line-height: 1;
+}
+
+.gita-content h2 em {
+  color: var(--gold);
+
+  font-weight: 400;
+}
+
+.gita-content p {
+  max-width: 650px;
+
+  margin-top: 21px;
+
+  color: var(--muted);
+
+  font-size: 11px;
+
+  line-height: 1.9;
+}
+
+
+/* =========================================================
+   INTEGRATION
+========================================================= */
+
+.approach-integration {
+  padding: 140px 0 150px;
+
+  background: #fdfaf5;
+
+  text-align: center;
+}
+
+.approach-integration-inner {
+  width: min(88%, 920px);
+
+  margin: 0 auto;
+}
+
+.integration-label {
+  color: var(--gold);
+
+  font-size: 8px;
+  font-weight: 600;
+
+  letter-spacing: 0.23em;
+  text-transform: uppercase;
+}
+
+.approach-integration h2 {
+  margin-top: 23px;
+
+  color: var(--forest-deep);
+
+  font-family: var(--serif);
+  font-size: clamp(48px, 5.2vw, 72px);
+  font-weight: 400;
+
+  line-height: 1;
+}
+
+.approach-integration h2 em {
+  color: var(--gold);
+
+  font-weight: 400;
+}
+
+.approach-integration > .approach-integration-inner > p {
+  max-width: 650px;
+
+  margin: 28px auto 0;
+
+  color: var(--muted);
+
+  font-size: 12px;
+
+  line-height: 1.9;
+}
+
+.integration-flow {
+  margin-top: 50px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 18px;
+
+  flex-wrap: wrap;
+}
+
+.integration-flow span {
+  color: var(--forest);
+
+  font-family: var(--serif);
+  font-size: 20px;
+}
+
+.integration-flow i {
+  color: var(--gold);
+
+  font-style: normal;
+}
+
+.integration-actions {
+  margin-top: 48px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 32px;
+}
+
+
+/* =========================================================
+   APPROACH RESPONSIVE
+========================================================= */
+
+@media (max-width: 950px) {
+
+  .approach-intro-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .approach-intro-copy {
+    padding-top: 0;
+  }
+
+  .approach-dimension-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .approach-dimension-card:nth-child(3),
+  .approach-dimension-card:nth-child(4) {
+    border-top: 1px solid rgba(255, 255, 255, 0.13);
+  }
+
+  .practice-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+
+@media (max-width: 700px) {
+
+  .approach-intro,
+  .approach-paths,
+  .supporting-practices,
+  .approach-integration {
+    padding: 100px 0;
+  }
+
+  .approach-dimensions {
+    padding: 100px 0;
+  }
+
+  .approach-dimension-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .approach-dimension-card {
+    border-left: 1px solid rgba(255, 255, 255, 0.13);
+  }
+
+  .approach-dimension-card:not(:first-child) {
+    border-top: 1px solid rgba(255, 255, 255, 0.13);
+  }
+
+  .approach-dimension-card > p {
+    min-height: auto;
+  }
+
+  .approach-path-row {
+    grid-template-columns: 45px 1fr;
+
+    gap: 15px 22px;
+  }
+
+  .approach-path-description {
+    grid-column: 2;
+  }
+
+  .practice-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gita-section-inner {
+    grid-template-columns: 1fr;
+
+    gap: 32px;
+  }
+
+  .gita-symbol {
+    width: 90px;
+    height: 90px;
+
+    font-size: 34px;
+  }
+
+  .integration-flow {
+    flex-direction: column;
+  }
+
+  .integration-flow i {
+    transform: rotate(90deg);
+  }
+
+  .integration-actions {
+    flex-direction: column;
+  }
+
+}
+

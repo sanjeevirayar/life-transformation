@@ -1,0 +1,41 @@
+
+/* =========================================================
+   GLOBAL THEME VARIABLES
+   Awaken the Krishna Within
+========================================================= */
+
+:root {
+  /* Background Colours */
+
+  --ivory: #f8f4ec;
+  --ivory-light: #fdfbf7;
+
+  /* Text Colours */
+
+  --charcoal: #292b28;
+  --muted: #6d706b;
+
+  /* Primary Brand Colours */
+
+  --forest: #34473d;
+  --forest-deep: #25352e;
+
+  /* Accent Colours */
+
+  --gold: #b3975c;
+  --gold-light: #d5c299;
+
+  /* Secondary Colours */
+
+  --blush: #eadcd8;
+  --blush-soft: #f4e9e5;
+
+  /* Borders */
+
+  --border: rgba(52, 71, 61, 0.14);
+
+  /* Font Families */
+
+  --serif: "Cormorant Garamond", Georgia, serif;
+  --sans: "Manrope", Arial, sans-serif;
+}

@@ -1,0 +1,81 @@
+/* =========================================================
+   GLOBAL BUTTON TYPOGRAPHY
+========================================================= */
+
+
+/* =========================================================
+   GLOBAL BUTTON TYPOGRAPHY — REFINED
+========================================================= */
+
+.header-cta,
+.button-primary,
+.button-text,
+.program-link,
+.audience-link,
+.story-link,
+.final-primary-button,
+.final-secondary-link,
+.giving-back-link,
+.journey-send {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: 0.045em;
+}
+
+/* Boxed action buttons */
+
+.header-cta,
+.button-primary,
+.final-primary-button,
+.journey-send {
+  min-height: 44px;
+  padding: 11px 20px;
+  text-align: center;
+}
+
+/* Header-specific proportions */
+
+.header-cta {
+  min-height: 42px;
+  padding: 9px 18px;
+  white-space: nowrap;
+}
+
+/* Text-style action links */
+
+.button-text,
+.program-link,
+.audience-link,
+.story-link,
+.final-secondary-link,
+.giving-back-link {
+  font-size: 12px;
+  letter-spacing: 0.035em;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .header-cta,
+  .button-primary,
+  .button-text,
+  .program-link,
+  .audience-link,
+  .story-link,
+  .final-primary-button,
+  .final-secondary-link,
+  .giving-back-link,
+  .journey-send {
+    font-size: 12px;
+  }
+
+  .header-cta,
+  .button-primary,
+  .final-primary-button,
+  .journey-send {
+    min-height: 42px;
+    padding: 10px 17px;
+  }
+}
+

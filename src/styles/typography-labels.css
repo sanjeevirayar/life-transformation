@@ -1,0 +1,66 @@
+/* =========================================================
+   GLOBAL SECTION LABEL TYPOGRAPHY
+========================================================= */
+
+.hero-eyebrow,
+.philosophy-label,
+.four-paths-label,
+.wisdom-label,
+.programs-label,
+.audience-label,
+.story-label,
+.giving-back-label,
+.final-journey-label,
+.inner-page-eyebrow,
+.approach-kicker,
+.return-within-label,
+.gita-label,
+.integration-label,
+.program-detail-label,
+.program-note-label,
+.women-return-label,
+.story-section-label,
+.story-influence-label,
+.giving-karma-label,
+.giving-intention-label,
+.journey-contact-kicker,
+.journey-direct-label,
+.journey-form-label {
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.6;
+  letter-spacing: 0.12em;
+}
+
+/* BRAND AND CARD SUBTITLES */
+
+.brand-subtitle,
+.path-subtitle,
+.footer-brand-subtitle,
+.program-detail-meta {
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* MOBILE TYPOGRAPHY */
+
+@media (max-width: 600px) {
+  .hero-eyebrow,
+  .philosophy-label,
+  .four-paths-label,
+  .wisdom-label,
+  .programs-label,
+  .audience-label,
+  .story-label,
+  .giving-back-label,
+  .final-journey-label,
+  .inner-page-eyebrow,
+  .approach-kicker,
+  .journey-contact-kicker,
+  .journey-form-label {
+    font-size: 12px;
+    letter-spacing: 0.1em;
+  }
+}
+
+

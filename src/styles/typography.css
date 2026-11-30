@@ -1,0 +1,416 @@
+/* =========================================================
+   GLOBAL READABILITY PASS
+   Keep decorative labels small.
+   Increase actual reading/body copy.
+========================================================= */
+
+:root {
+  --readable-text: #575c57;
+  --body-copy-size: 16px;
+  --body-copy-weight: 400;
+  --body-copy-line: 1.8;
+}
+
+
+/* =========================================================
+   LIGHT BACKGROUND — MAIN BODY COPY
+========================================================= */
+
+.hero-supporting,
+
+.philosophy-copy p,
+.four-paths-header > p,
+.path-card > p,
+.wisdom-content p,
+
+.programs-header > p,
+.program-description,
+
+.audience-heading > p,
+.audience-description,
+
+.story-intro,
+.story-milestone p,
+
+.final-journey > .final-journey-inner > p,
+
+.inner-page-hero p,
+
+.approach-intro-copy p,
+.sacred-approach-header > p,
+.sacred-path > p,
+.return-within > p,
+.gita-content p,
+.approach-integration > .approach-integration-inner > p,
+
+.programs-page-intro-copy p,
+.program-detail-description,
+.program-detail-side li,
+.personal-journey-heading > p,
+.personal-journey-flow p,
+.program-note-inner p,
+.programs-page-cta-inner p,
+
+.women-intro-copy p,
+.women-practices-heading > p,
+.women-return > .women-return-inner > p,
+.women-program-card p,
+
+.young-intro-copy p,
+.young-explore-heading > p,
+.young-age-heading > p,
+.young-parent-content p,
+
+.story-opening-content > p,
+.story-vows-content > p,
+.story-learning-heading > p,
+.story-learning-grid p,
+.many-worlds-heading p,
+.story-influence-block p,
+.story-purpose-inner > p,
+.story-continues p,
+
+.giving-page-copy p,
+.giving-karma-content p,
+.giving-intention p,
+.giving-future-heading > p,
+
+.journey-contact-text,
+.journey-contact-points p,
+.journey-contact-closing p,
+
+.not-found p {
+
+  color: var(--readable-text);
+
+  font-size: var(--body-copy-size);
+  font-weight: var(--body-copy-weight);
+
+  line-height: var(--body-copy-line);
+}
+
+
+/* =========================================================
+   DARK BACKGROUND — BODY COPY
+========================================================= */
+
+.program-card-featured .program-description,
+
+.giving-back-content > p,
+
+.approach-section-heading > p,
+
+.women-experiences-heading > p,
+.women-cta p,
+
+.young-cta p,
+
+.story-sadhana-heading > p,
+
+.giving-ripple-header > p,
+.giving-ripple-flow p,
+.giving-page-cta p {
+
+  color: rgba(255, 255, 255, 0.78);
+
+  font-size: var(--body-copy-size);
+  font-weight: 400;
+
+  line-height: 1.8;
+}
+
+
+/* =========================================================
+   SMALLER SUPPORTING COPY
+   Still readable, but visually secondary
+========================================================= */
+
+.program-phase-stack p,
+.personal-journey-flow p,
+.story-learning-grid p,
+.women-program-card p,
+.giving-ripple-flow p,
+.journey-contact-points p {
+
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+
+/* =========================================================
+   FORM READABILITY
+========================================================= */
+
+.journey-field input,
+.journey-field select,
+.journey-field textarea {
+
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+
+/* =========================================================
+   NAVIGATION
+========================================================= */
+
+.main-nav a {
+  font-size: 13px;
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+  :root {
+    --body-copy-size: 16px;
+  }
+
+}
+
+  /* =========================================================
+   TYPOGRAPHY HIERARCHY — SECONDARY TEXT
+========================================================= */
+
+:root {
+  --text-body: 16px;
+  --text-supporting: 14px;
+  --text-caption: 14px;
+  --text-ui: 14px;
+  --text-label: 11px;
+  --text-micro: 11px;
+}
+
+
+/* =========================================================
+   SECTION LABELS / EYEBROWS / OVERLINES
+========================================================= */
+
+.hero-eyebrow,
+.philosophy-label,
+.four-paths-label,
+.programs-label,
+.program-overline,
+.audience-label,
+.audience-overline,
+.story-label,
+.giving-back-label,
+
+.approach-kicker,
+.wisdom-label,
+
+.dimension-number,
+.sacred-path-number,
+.sacred-small-title,
+.return-within-label,
+.gita-label,
+.integration-label,
+
+.program-detail-number,
+.program-detail-label,
+.program-note-label,
+.personal-journey-flow span,
+.personal-journey-heading > span,
+.programs-page-cta-inner > span,
+
+.women-step-number,
+.women-practice-list span,
+.women-return-label,
+.women-program-card > span,
+.women-cta-inner > span,
+
+.young-age-range,
+.young-practice-row span,
+.young-parent-content > span,
+.young-cta-inner > span,
+
+.story-section-label,
+.vows-grid article > span,
+.sadhana-time,
+.story-learning-grid > article > span,
+.many-worlds-heading > span,
+.many-worlds-list > div > span,
+.story-influence-label,
+.story-continues-inner > span,
+
+.giving-ripple-flow article > span,
+.giving-karma-label,
+.giving-intention-label,
+.giving-future-grid article > span,
+.giving-transparency-content > span,
+.giving-page-cta-inner > span {
+
+  font-size: var(--text-label);
+}
+
+
+/* =========================================================
+   NUMBERS / SMALL META
+========================================================= */
+
+.path-number,
+.program-index,
+.program-focus span,
+.program-phases span,
+.practice-card > span,
+.women-experience-grid span,
+.young-pillars-grid span {
+
+  font-size: var(--text-micro);
+}
+
+
+/* =========================================================
+   TAGS / PILLS
+========================================================= */
+
+.path-focus span,
+.program-theme-list span,
+.audience-focus span,
+.young-age-card .young-age-focus span {
+
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+
+/* =========================================================
+   LINKS / BUTTONS
+========================================================= */
+
+.header-cta,
+.button-primary,
+.button-text,
+
+.program-link,
+.audience-link,
+.story-link,
+
+.final-primary-button,
+.final-secondary-link,
+.giving-back-link,
+.journey-send {
+
+  font-size: var(--text-ui);
+}
+
+
+/* =========================================================
+   HERO + DECORATIVE SUPPORTING TEXT
+========================================================= */
+
+.brand-subtitle {
+  font-size: 10px;
+}
+
+.hero-circle-text,
+.hero-scroll {
+
+  font-size: 10px;
+}
+
+.hero-emblem-caption p {
+
+  font-size: var(--text-caption);
+}
+
+
+/* =========================================================
+   CARD SUPPORTING / SECONDARY COPY
+========================================================= */
+
+.programs-note p,
+.audience-message p,
+.return-within-line p,
+.many-worlds-list small,
+.journey-contact-closing-inner > span {
+
+  font-size: var(--text-caption);
+}
+
+
+/* =========================================================
+   CONTACT FORM
+========================================================= */
+
+.journey-field label {
+
+  font-size: 12px;
+}
+
+.journey-field input,
+.journey-field select,
+.journey-field textarea {
+
+  font-size: 16px;
+}
+
+.journey-consent > span {
+
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.journey-phone small {
+
+  font-size: 11px;
+}
+
+.journey-contact-points span {
+
+  font-size: 11px;
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+  :root {
+  --text-body: 16px;
+  --text-supporting: 14px;
+  --text-caption: 14px;
+  --text-ui: 14px;
+  --text-label: 11px;
+  --text-micro: 11px;
+  }
+
+  .hero-eyebrow,
+  .philosophy-label,
+  .four-paths-label,
+  .programs-label,
+  .audience-label,
+  .story-label,
+  .approach-kicker {
+
+    font-size: 11px;
+  }
+
+}
+
+/* =========================================================
+   SMALL BOXED LABELS / TAGS
+========================================================= */
+
+.path-focus span,
+.program-theme-list span,
+.audience-focus span,
+.sacred-practices span,
+.program-methods-grid span,
+.young-age-tags span {
+
+  padding: 7px 10px;
+
+  font-size: 9px;
+  font-weight: 500;
+
+  line-height: 1.4;
+  letter-spacing: 0.08em;
+}
+
+

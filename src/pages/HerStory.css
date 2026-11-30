@@ -1,0 +1,913 @@
+/* =========================================================
+   STORY OPENING
+========================================================= */
+
+.story-opening {
+  padding: 140px 0;
+
+  background: var(--ivory-light);
+}
+
+.story-opening-inner {
+  width: min(88%, 1180px);
+
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+
+  gap: clamp(65px, 9vw, 130px);
+
+  align-items: center;
+}
+
+
+/* IMAGE */
+
+.story-opening-image {
+  position: relative;
+}
+
+.story-opening-image img {
+  width: 100%;
+  height: 670px;
+
+  display: block;
+
+  object-fit: cover;
+  object-position: center;
+}
+
+.story-opening-image::before {
+  content: "";
+
+  position: absolute;
+  z-index: -1;
+
+  top: -22px;
+  left: -22px;
+
+  width: 88%;
+  height: 94%;
+
+  border: 1px solid var(--gold-light);
+}
+
+.story-image-caption {
+  position: absolute;
+
+  left: -25px;
+  bottom: 32px;
+
+  padding: 17px 23px;
+
+  background: var(--forest-deep);
+
+  color: var(--gold-light);
+
+  font-family: var(--serif);
+  font-size: 16px;
+  font-style: italic;
+}
+
+
+/* CONTENT */
+
+.story-opening-content h2 {
+  color: var(--forest-deep);
+
+  font-family: var(--serif);
+  font-size: clamp(49px, 5vw, 73px);
+  font-weight: 400;
+
+  line-height: 0.98;
+}
+
+.story-opening-content h2 em {
+  color: var(--gold);
+
+  font-weight: 400;
+}
+
+.story-opening-content > p {
+  max-width: 570px;
+
+  margin-top: 21px;
+
+  color: var(--muted);
+
+  font-size: 12px;
+
+  line-height: 1.95;
+}
+
+.story-opening-content .story-opening-lead {
+  margin-top: 31px;
+
+  color: var(--forest);
+
+  font-family: var(--serif);
+  font-size: 22px;
+
+  line-height: 1.45;
+}
+
+
+/* =========================================================
+   FOUR VOWS
+========================================================= */
+
+.story-vows {
+  padding: 140px 0 150px;
+
+  background: #f5efe6;
+}
+
+.story-vows-inner {
+  width: min(88%, 1180px);
+
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 180px 1fr;
+
+  gap: 65px;
+}
+
+.story-vows-year {
+  color: rgba(179, 151, 92, 0.32);
+
+  font-family: var(--serif);
+  font-size: 78px;
+
+  line-height: 1;
+}
+
+.story-section-label {
+  color: var(--gold);
+
+  font-size: 8px;
+  font-weight: 600;
+
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.story-vows-content > h2 {
+  margin-top: 15px;
+
+  color: var(--forest-deep);
+
+  font-family: var(--serif);
+  font-size: clamp(50px, 5.2vw, 74px);
+  font-weight: 400;
+
+  line-height: 0.98;
+}
+
+.story-vows-content > h2 em {
+  color: var(--gold);
+
+  font-weight: 400;
+}
+
+.story-vows-content > p {
+  max-width: 650px;
+
+  margin-top: 27px;
+
+  color: var(--muted);
+
+  font-size: 12px;
+
+  line-height: 1.9;
+}
+
+
+/* VOW CARDS */
+
+.vows-grid {
+  margin-top: 58px;
+
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+
+  border-top: 1px solid var(--border);
+  border-left: 1px solid var(--border);
+}
+
+.vows-grid article {
+  min-height: 240px;
+
+  padding: 28px;
+
+  border-right: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.vows-grid article > span {
+  color: var(--gold);
+
+  font-size: 8px;
+
+  letter-spacing: 0.16em;
+}
+
+.vows-grid h3 {
+  margin-top: 30px;
+
+  color: var(--forest-deep);
+
+  font-family: var(--serif);
+  font-size: 27px;
+  font-weight: 400;
+}
+
+.vows-grid p {
+  margin-top: 12px;
+
+  color: var(--muted);
+
+  font-size: 10.5px;
+
+  line-height: 1.85;
+}
+
+.story-vows-note {
+  width: min(100%, 520px);
+
+  margin-top: 43px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 18px;
+}
+
+.story-vows-note span {
+  width: 42px;
+  height: 1px;
+
+  background: var(--gold);
+}
+
+.story-vows-note p {
+  color: var(--forest);
+
+  font-family: var(--serif);
+  font-size: 17px;
+  font-style: italic;
+}
+
+
+/* =========================================================
+   SADHANA
+========================================================= */
+
+.story-sadhana {
+  padding: 140px 0 150px;
+
+  background: var(--forest-deep);
+}
+
+.story-sadhana-inner {
+  width: min(88%, 1100px);
+
+  margin: 0 auto;
+}
+
+.story-sadhana-heading {
+  max-width: 720px;
+}
+
+.story-sadhana-heading h2 {
+  color: white;
+
+  font-family: var(--serif);
+  font-size: clamp(49px, 5.3vw, 75px);
+  font-weight: 400;
+
+  line-height: 0.98;
+}
+
+.story-sadhana-heading h2 em {
+  color: var(--gold-light);
+
+  font-weight: 400;
+}
+
+.story-sadhana-heading > p {
+  max-width: 530px;
+
+  margin-top: 24px;
+
+  color: rgba(255, 255, 255, 0.55);
+
+  font-size: 12px;
+
+  line-height: 1.9;
+}
+
+
+/* TIMELINE */
+
+.sadhana-timeline {
+  margin-top: 65px;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.sadhana-timeline article {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+
+  gap: 45px;
+
+  padding: 34px 0;
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.sadhana-time {
+  padding-top: 5px;
+
+  color: var(--gold-light);
+
+  font-size: 8px;
+  font-weight: 600;
+
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.sadhana-timeline h3 {
+  color: white;
+
+  font-family: var(--serif);
+  font-size: 27px;
+  font-weight: 400;
+}
+
+.sadhana-timeline p {
+  max-width: 650px;
+
+  margin-top: 11px;
+
+  color: rgba(255, 255, 255, 0.55);
+
+  font-size: 10.5px;
+
+  line-height: 1.9;
+}
+
+
+/* =========================================================
+   LEARNING
+========================================================= */
+
+.story-learning {
+  padding: 140px 0 150px;
+
+  background: var(--ivory-light);
+}
+
+.story-learning-inner {
+  width: min(88%, 1180px);
+
+  margin: 0 auto;
+}
+
+.story-learning-heading {
+  max-width: 760px;
+}
+
+.story-learning-heading h2 {
+  color: var(--forest-deep);
+
+  font-family: var(--serif);
+  font-size: clamp(49px, 5.2vw, 73px);
+  font-weight: 400;
+
+  line-height: 0.98;
+}
+
+.story-learning-heading h2 em {
+  color: var(--gold);
+
+  font-weight: 400;
+}
+
+.story-learning-heading > p {
+  max-width: 620px;
+
+  margin-top: 26px;
+
+  color: var(--muted);
+
+  font-size: 12px;
+
+  line-height: 1.9;
+}
+
+.story-learning-grid {
+  margin-top: 60px;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.story-learning-grid article {
+  min-height: 350px;
+
+  padding: 30px;
+
+  border-right: 1px solid var(--border);
+}
+
+.story-learning-grid article:first-child {
+  border-left: 1px solid var(--border);
+}
+
+.story-learning-grid > article > span {
+  color: var(--gold);
+
+  font-size: 8px;
+
+  letter-spacing: 0.16em;
+}
+
+.story-learning-grid h3 {
+  margin-top: 34px;
+
+  color: var(--forest-deep);
+
+  font-family: var(--serif);
+  font-size: 27px;
+  font-weight: 400;
+
+  line-height: 1.05;
+}
+
+.story-learning-grid p {
+  margin-top: 18px;
+
+  color: var(--muted);
+
+  font-size: 10px;
+
+  line-height: 1.9;
+}
+
+
+/* =========================================================
+   MANY WORLDS
+========================================================= */
+
+.story-many-worlds {
+  padding: 125px 0 135px;
+
+  background: var(--blush-soft);
+}
+
+.story-many-worlds-inner {
+  width: min(88%, 1100px);
+
+  margin: 0 auto;
+}
+
+.many-worlds-heading {
+  max-width: 720px;
+}
+
+.many-worlds-heading > span {
+  color: var(--gold);
+
+  font-size: 8px;
+  font-weight: 600;
+
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.many-worlds-heading h2 {
+  margin-top: 17px;
+
+  color: var(--forest-deep);
+
+  font-family: var(--serif);
+  font-size: clamp(48px, 5vw, 70px);
+  font-weight: 400;
+
+  line-height: 0.98;
+}
+
+.many-worlds-heading h2 em {
+  color: var(--gold);
+
+  font-weight: 400;
+}
+
+.many-worlds-heading p {
+  max-width: 560px;
+
+  margin-top: 25px;
+
+  color: var(--muted);
+
+  font-size: 12px;
+
+  line-height: 1.9;
+}
+
+.many-worlds-list {
+  margin-top: 60px;
+
+  border-top: 1px solid rgba(52, 71, 61, 0.13);
+}
+
+.many-worlds-list > div {
+  display: grid;
+  grid-template-columns: 70px 1fr auto;
+
+  align-items: center;
+
+  padding: 24px 0;
+
+  border-bottom: 1px solid rgba(52, 71, 61, 0.13);
+}
+
+.many-worlds-list > div > span {
+  color: var(--gold);
+
+  font-size: 8px;
+
+  letter-spacing: 0.16em;
+}
+
+.many-worlds-list strong {
+  color: var(--forest);
+
+  font-family: var(--serif);
+  font-size: 23px;
+  font-weight: 400;
+}
+
+.many-worlds-list small {
+  color: var(--muted);
+
+  font-size: 9px;
+
+  letter-spacing: 0.06em;
+}
+
+
+/* =========================================================
+   SHIVA / KRISHNA INFLUENCE
+========================================================= */
+
+.story-influence {
+  background: #faf6ef;
+}
+
+.story-influence-inner {
+  width: min(100%, 1280px);
+
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 1fr 160px 1fr;
+}
+
+.story-influence-block {
+  min-height: 480px;
+
+  padding: 75px 60px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.story-influence-block:first-child {
+  background: var(--forest-deep);
+}
+
+.story-influence-block:last-child {
+  background: var(--blush-soft);
+}
+
+.story-influence-label {
+  color: var(--gold);
+
+  font-size: 8px;
+  font-weight: 600;
+
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.story-influence-block:first-child .story-influence-label {
+  color: var(--gold-light);
+}
+
+.story-influence-block h3 {
+  margin-top: 15px;
+
+  color: var(--forest-deep);
+
+  font-family: var(--serif);
+  font-size: clamp(43px, 4.4vw, 60px);
+  font-weight: 400;
+
+  line-height: 0.95;
+}
+
+.story-influence-block:first-child h3 {
+  color: white;
+}
+
+.story-influence-block h3 em {
+  color: var(--gold);
+
+  font-weight: 400;
+}
+
+.story-influence-block:first-child h3 em {
+  color: var(--gold-light);
+}
+
+.story-influence-block p {
+  max-width: 430px;
+
+  margin-top: 25px;
+
+  color: var(--muted);
+
+  font-size: 11px;
+
+  line-height: 1.9;
+}
+
+.story-influence-block:first-child p {
+  color: rgba(255, 255, 255, 0.58);
+}
+
+.story-influence-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #f5efe6;
+
+  color: var(--gold);
+
+  font-family: var(--serif);
+  font-size: 45px;
+}
+
+
+/* =========================================================
+   PURPOSE
+========================================================= */
+
+.story-purpose {
+  padding: 140px 0 150px;
+
+  background: var(--ivory-light);
+}
+
+.story-purpose-inner {
+  width: min(88%, 860px);
+
+  margin: 0 auto;
+}
+
+.story-purpose h2 {
+  color: var(--forest-deep);
+
+  font-family: var(--serif);
+  font-size: clamp(49px, 5.2vw, 72px);
+  font-weight: 400;
+
+  line-height: 0.98;
+}
+
+.story-purpose h2 em {
+  color: var(--gold);
+
+  font-weight: 400;
+}
+
+.story-purpose-inner > p {
+  max-width: 690px;
+
+  margin-top: 22px;
+
+  color: var(--muted);
+
+  font-size: 12px;
+
+  line-height: 1.95;
+}
+
+.story-purpose-inner .story-purpose-lead {
+  margin-top: 32px;
+
+  color: var(--forest);
+
+  font-family: var(--serif);
+  font-size: 21px;
+
+  line-height: 1.5;
+}
+
+.story-purpose blockquote {
+  margin-top: 55px;
+
+  padding: 35px 0 35px 35px;
+
+  border-left: 1px solid var(--gold);
+
+  color: var(--forest);
+
+  font-family: var(--serif);
+  font-size: clamp(22px, 2.3vw, 31px);
+  font-style: italic;
+
+  line-height: 1.45;
+}
+
+
+/* =========================================================
+   STORY CONTINUES
+========================================================= */
+
+.story-continues {
+  padding: 130px 0 140px;
+
+  background: #f5efe6;
+
+  text-align: center;
+}
+
+.story-continues-inner {
+  width: min(88%, 820px);
+
+  margin: 0 auto;
+}
+
+.story-continues-inner > span {
+  color: var(--gold);
+
+  font-size: 8px;
+  font-weight: 600;
+
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.story-continues h2 {
+  margin-top: 20px;
+
+  color: var(--forest-deep);
+
+  font-family: var(--serif);
+  font-size: clamp(48px, 5vw, 70px);
+  font-weight: 400;
+
+  line-height: 1;
+}
+
+.story-continues h2 em {
+  color: var(--gold);
+
+  font-weight: 400;
+}
+
+.story-continues p {
+  max-width: 610px;
+
+  margin: 27px auto 0;
+
+  color: var(--muted);
+
+  font-size: 12px;
+
+  line-height: 1.9;
+}
+
+.story-continues-actions {
+  margin-top: 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 32px;
+}
+
+
+/* =========================================================
+   STORY RESPONSIVE
+========================================================= */
+
+@media (max-width: 950px) {
+
+  .story-opening-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .story-opening-image {
+    width: min(100%, 600px);
+  }
+
+  .story-vows-inner {
+    grid-template-columns: 1fr;
+
+    gap: 30px;
+  }
+
+  .story-learning-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .story-learning-grid article:nth-child(3),
+  .story-learning-grid article:nth-child(4) {
+    border-top: 1px solid var(--border);
+  }
+
+  .story-influence-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .story-influence-center {
+    min-height: 100px;
+  }
+
+}
+
+
+@media (max-width: 650px) {
+
+  .story-opening,
+  .story-vows,
+  .story-sadhana,
+  .story-learning,
+  .story-many-worlds,
+  .story-purpose,
+  .story-continues {
+    padding: 95px 0 105px;
+  }
+
+  .story-opening-image img {
+    height: 520px;
+  }
+
+  .story-image-caption {
+    left: -10px;
+  }
+
+  .vows-grid,
+  .story-learning-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .story-learning-grid article {
+    border-left: 1px solid var(--border);
+  }
+
+  .story-learning-grid article:not(:first-child) {
+    border-top: 1px solid var(--border);
+  }
+
+  .sadhana-timeline article {
+    grid-template-columns: 1fr;
+
+    gap: 10px;
+  }
+
+  .many-worlds-list > div {
+    grid-template-columns: 45px 1fr;
+
+    gap: 10px;
+  }
+
+  .many-worlds-list small {
+    grid-column: 2;
+  }
+
+  .story-influence-block {
+    min-height: auto;
+
+    padding: 70px 28px;
+  }
+
+  .story-continues-actions {
+    flex-direction: column;
+  }
+
+}
+

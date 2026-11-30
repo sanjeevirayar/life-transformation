@@ -1,0 +1,1030 @@
+/* =========================================================
+   HER STORY — CERTIFICATES
+========================================================= */
+
+.story-certificates {
+  position: relative;
+
+  padding: 130px 0 140px;
+
+  background: #f8f3eb;
+
+  overflow: hidden;
+}
+
+
+/* subtle decorative glow */
+
+.story-certificates::before {
+  content: "";
+
+  position: absolute;
+
+  width: 420px;
+  height: 420px;
+
+  top: -220px;
+  right: -170px;
+
+  border-radius: 50%;
+
+  background: rgba(234, 220, 216, 0.28);
+
+  pointer-events: none;
+}
+
+
+.story-certificates-inner {
+  position: relative;
+  z-index: 2;
+
+  width: min(88%, 1280px);
+
+  margin: 0 auto;
+}
+
+
+/* =========================================================
+   CERTIFICATE HEADING
+========================================================= */
+
+.story-certificates-heading {
+  max-width: 790px;
+
+  margin-bottom: 68px;
+}
+
+
+.story-certificates-heading h2 {
+  color: var(--forest-deep);
+
+  font-family: var(--serif);
+
+  font-size: clamp(48px, 5vw, 72px);
+  font-weight: 400;
+
+  line-height: 0.98;
+  letter-spacing: -0.03em;
+}
+
+
+.story-certificates-heading h2 em {
+  color: var(--gold);
+
+  font-weight: 400;
+}
+
+
+.story-certificates-heading > p {
+  max-width: 680px;
+
+  margin-top: 28px;
+
+  color: var(--readable-text);
+
+  font-size: 16px;
+  font-weight: 400;
+
+  line-height: 1.8;
+}
+
+
+/* =========================================================
+   CERTIFICATE GRID
+========================================================= */
+
+.story-certificate-grid {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 26px;
+}
+
+
+/* =========================================================
+   CERTIFICATE CARD
+========================================================= */
+
+.story-certificate-card {
+  position: relative;
+
+  padding: 18px;
+
+  background: rgba(255, 255, 255, 0.58);
+
+  border: 1px solid rgba(52, 71, 61, 0.12);
+
+  transition:
+    transform 0.35s ease,
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+
+.story-certificate-card:hover {
+  transform: translateY(-5px);
+
+  border-color: rgba(179, 151, 92, 0.4);
+
+  box-shadow: 0 24px 45px rgba(37, 53, 46, 0.07);
+}
+
+
+/* certificate itself */
+
+.story-certificate-card img {
+  width: 100%;
+  height: 330px;
+
+  display: block;
+
+  padding: 12px;
+
+  object-fit: contain;
+
+  background: white;
+
+  border: 1px solid rgba(52, 71, 61, 0.08);
+}
+
+
+/* information underneath */
+
+.story-certificate-card > div {
+  display: grid;
+
+  grid-template-columns: 38px 1fr;
+
+  gap: 15px;
+
+  align-items: start;
+
+  padding: 20px 5px 5px;
+}
+
+
+.story-certificate-card > div span {
+  color: var(--gold);
+
+  font-size: 10px;
+  font-weight: 600;
+
+  letter-spacing: 0.14em;
+}
+
+
+.story-certificate-card > div p {
+  color: var(--forest-deep);
+
+  font-family: var(--serif);
+
+  font-size: 21px;
+  font-weight: 500;
+
+  line-height: 1.25;
+}
+
+
+
+/* =========================================================
+   HER STORY — JOURNEY GALLERY
+========================================================= */
+
+.story-gallery {
+  position: relative;
+
+  padding: 135px 0 145px;
+
+  background: var(--ivory-light);
+
+  overflow: hidden;
+}
+
+
+.story-gallery-inner {
+  width: min(88%, 1280px);
+
+  margin: 0 auto;
+}
+
+
+/* =========================================================
+   GALLERY HEADING
+========================================================= */
+
+.story-gallery-heading {
+  max-width: 800px;
+
+  margin-bottom: 70px;
+}
+
+
+.story-gallery-heading > span {
+  display: block;
+
+  margin-bottom: 22px;
+
+  color: var(--gold);
+
+  font-size: 11px;
+  font-weight: 600;
+
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+
+.story-gallery-heading h2 {
+  color: var(--forest-deep);
+
+  font-family: var(--serif);
+
+  font-size: clamp(48px, 5vw, 74px);
+  font-weight: 400;
+
+  line-height: 0.98;
+  letter-spacing: -0.03em;
+}
+
+
+.story-gallery-heading h2 em {
+  color: var(--gold);
+
+  font-weight: 400;
+}
+
+
+.story-gallery-heading p {
+  max-width: 670px;
+
+  margin-top: 28px;
+
+  color: var(--readable-text);
+
+  font-size: 16px;
+  font-weight: 400;
+
+  line-height: 1.8;
+}
+
+
+
+/* =========================================================
+   JOURNEY IMAGE GRID
+========================================================= */
+
+.story-gallery-grid {
+  display: grid;
+
+  grid-template-columns: 1.35fr 0.8fr 0.8fr;
+  grid-template-rows: repeat(2, 310px);
+
+  gap: 18px;
+}
+
+
+/* =========================================================
+   GALLERY ITEM
+========================================================= */
+
+.story-gallery-grid figure {
+  position: relative;
+
+  margin: 0;
+
+  overflow: hidden;
+
+  background: var(--blush-soft);
+}
+
+
+.story-gallery-grid figure:first-child {
+  grid-row: 1 / 3;
+}
+
+
+.story-gallery-grid img {
+  width: 100%;
+  height: 100%;
+
+  display: block;
+
+  object-fit: cover;
+
+  transition:
+    transform 0.6s ease,
+    filter 0.6s ease;
+}
+
+
+.story-gallery-grid figure:hover img {
+  transform: scale(1.025);
+
+  filter: saturate(0.92);
+}
+
+
+
+/* =========================================================
+   PHOTO CAPTIONS
+========================================================= */
+
+.story-gallery-grid figcaption {
+  position: absolute;
+
+  left: 18px;
+  right: 18px;
+  bottom: 18px;
+
+  width: max-content;
+  max-width: calc(100% - 36px);
+
+  padding: 10px 14px;
+
+  background: rgba(37, 53, 46, 0.88);
+
+  color: rgba(255, 255, 255, 0.9);
+
+  font-family: var(--serif);
+
+  font-size: 15px;
+  font-style: italic;
+
+  line-height: 1.3;
+
+  backdrop-filter: blur(8px);
+}
+
+
+
+/* =========================================================
+   OPTIONAL VIEW-MORE LINK
+========================================================= */
+
+.story-gallery-more,
+.story-certificates-more {
+  width: max-content;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  margin-top: 40px;
+
+  padding-bottom: 7px;
+
+  border-bottom: 1px solid var(--gold-light);
+
+  color: var(--forest);
+
+  font-size: 12px;
+  font-weight: 600;
+
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+
+.story-gallery-more span,
+.story-certificates-more span {
+  color: var(--gold);
+
+  font-size: 18px;
+
+  transition: transform 0.3s ease;
+}
+
+
+.story-gallery-more:hover span,
+.story-certificates-more:hover span {
+  transform: translateX(5px);
+}
+
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1000px) {
+
+  .story-certificate-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+
+  .story-gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: 470px 300px 300px;
+  }
+
+
+  .story-gallery-grid figure:first-child {
+    grid-column: 1 / 3;
+    grid-row: auto;
+  }
+
+}
+
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 650px) {
+
+  .story-certificates,
+  .story-gallery {
+    padding: 90px 0 100px;
+  }
+
+
+  .story-certificates-inner,
+  .story-gallery-inner {
+    width: 88%;
+  }
+
+
+  .story-certificates-heading,
+  .story-gallery-heading {
+    margin-bottom: 48px;
+  }
+
+
+  .story-certificates-heading h2,
+  .story-gallery-heading h2 {
+    font-size: 42px;
+  }
+
+
+  .story-certificates-heading > p,
+  .story-gallery-heading p {
+    font-size: 16px;
+
+    line-height: 1.75;
+  }
+
+
+  /* certificates */
+
+  .story-certificate-grid {
+    grid-template-columns: 1fr;
+
+    gap: 22px;
+  }
+
+
+  .story-certificate-card img {
+    height: auto;
+
+    min-height: 250px;
+    max-height: 390px;
+  }
+
+
+  .story-certificate-card > div p {
+    font-size: 20px;
+  }
+
+
+  /* journey photos */
+
+  .story-gallery-grid {
+    display: grid;
+
+    grid-template-columns: 1fr;
+    grid-template-rows: none;
+
+    gap: 14px;
+  }
+
+
+  .story-gallery-grid figure,
+  .story-gallery-grid figure:first-child {
+    grid-column: auto;
+    grid-row: auto;
+
+    height: 390px;
+  }
+
+
+  .story-gallery-grid figure:first-child {
+    height: 500px;
+  }
+
+
+  .story-gallery-grid figcaption {
+    left: 14px;
+    right: 14px;
+    bottom: 14px;
+
+    max-width: calc(100% - 28px);
+
+    font-size: 14px;
+  }
+
+}
+
+/* =========================================================
+   GIVING BACK
+========================================================= */
+
+.giving-back {
+  position: relative;
+
+  padding: 145px 0 150px;
+
+  overflow: hidden;
+
+  background: var(--forest-deep);
+
+  color: white;
+}
+
+.giving-back::before {
+  content: "";
+
+  position: absolute;
+
+  width: 500px;
+  height: 500px;
+
+  right: -230px;
+  top: -220px;
+
+  border: 1px solid rgba(213, 194, 153, 0.09);
+  border-radius: 50%;
+}
+
+.giving-back::after {
+  content: "";
+
+  position: absolute;
+
+  width: 350px;
+  height: 350px;
+
+  left: -180px;
+  bottom: -170px;
+
+  border-radius: 50%;
+
+  background: rgba(234, 220, 216, 0.035);
+}
+
+.giving-back-inner {
+  position: relative;
+  z-index: 2;
+
+  width: min(88%, 1200px);
+
+  margin: 0 auto;
+}
+
+
+/* =========================================================
+   LABEL
+========================================================= */
+
+.giving-back-label {
+  display: flex;
+  align-items: center;
+
+  gap: 14px;
+
+  margin-bottom: 60px;
+
+  color: var(--gold-light);
+
+  font-size: 9px;
+  font-weight: 600;
+
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+}
+
+.giving-back-label span {
+  width: 38px;
+  height: 1px;
+
+  background: var(--gold-light);
+}
+
+
+/* =========================================================
+   LAYOUT
+========================================================= */
+
+.giving-back-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+
+  gap: clamp(70px, 9vw, 140px);
+
+  align-items: start;
+}
+
+
+/* =========================================================
+   HEADING
+========================================================= */
+
+.giving-back-heading h2 {
+  color: white;
+
+  font-family: var(--serif);
+  font-size: clamp(58px, 6vw, 90px);
+  font-weight: 400;
+
+  line-height: 0.92;
+  letter-spacing: -0.035em;
+}
+
+.giving-back-heading h2 em {
+  color: var(--gold-light);
+
+  font-weight: 400;
+}
+
+
+/* =========================================================
+   CONTENT
+========================================================= */
+
+.giving-back-content {
+  max-width: 600px;
+}
+
+.giving-back-content > p {
+  color: rgba(255, 255, 255, 0.6);
+
+  font-size: 12px;
+  font-weight: 300;
+
+  line-height: 1.95;
+}
+
+.giving-back-content > p + p {
+  margin-top: 22px;
+}
+
+.giving-back-lead {
+  color: rgba(255, 255, 255, 0.86) !important;
+
+  font-family: var(--serif);
+  font-size: 22px !important;
+  font-weight: 400 !important;
+
+  line-height: 1.45 !important;
+}
+
+
+/* =========================================================
+   QUOTE
+========================================================= */
+
+.giving-back-quote {
+  position: relative;
+
+  margin-top: 42px;
+
+  padding: 30px 0 30px 34px;
+
+  border-left: 1px solid rgba(213, 194, 153, 0.55);
+}
+
+.giving-quote-mark {
+  position: absolute;
+
+  top: 5px;
+  left: 12px;
+
+  color: rgba(213, 194, 153, 0.32);
+
+  font-family: var(--serif);
+  font-size: 52px;
+
+  line-height: 1;
+}
+
+.giving-back-quote p {
+  max-width: 430px;
+
+  color: var(--gold-light);
+
+  font-family: var(--serif);
+  font-size: 23px;
+  font-style: italic;
+
+  line-height: 1.4;
+}
+
+
+/* =========================================================
+   LINK
+========================================================= */
+
+.giving-back-link {
+  width: max-content;
+
+  margin-top: 36px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 14px;
+
+  padding-bottom: 7px;
+
+  border-bottom: 1px solid rgba(213, 194, 153, 0.4);
+
+  color: white;
+
+  font-size: 9px;
+  font-weight: 600;
+
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.giving-back-link span {
+  color: var(--gold-light);
+
+  font-size: 18px;
+
+  transition: transform 0.3s ease;
+}
+
+.giving-back-link:hover span {
+  transform: translateX(6px);
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 850px) {
+
+  .giving-back-grid {
+    grid-template-columns: 1fr;
+
+    gap: 50px;
+  }
+
+  .giving-back-content {
+    max-width: 680px;
+  }
+
+}
+
+
+@media (max-width: 600px) {
+
+  .giving-back {
+    padding: 100px 0 110px;
+  }
+
+  .giving-back-label {
+    margin-bottom: 42px;
+  }
+
+  .giving-back-heading h2 {
+    font-size: 60px;
+  }
+
+  .giving-back-lead {
+    font-size: 20px !important;
+  }
+
+  .giving-back-quote p {
+    font-size: 20px;
+  }
+
+}
+
+/* =========================================================
+   FINAL JOURNEY CTA
+========================================================= */
+
+.final-journey {
+  position: relative;
+
+  padding: 145px 0 150px;
+
+  overflow: hidden;
+
+  background:
+    linear-gradient(
+      135deg,
+      #f8f1e8 0%,
+      #fdfaf5 50%,
+      #f3e7e2 100%
+    );
+
+  text-align: center;
+}
+
+.final-journey::before {
+  content: "";
+
+  position: absolute;
+
+  width: 520px;
+  height: 520px;
+
+  top: -330px;
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  border: 1px solid rgba(179, 151, 92, 0.14);
+  border-radius: 50%;
+}
+
+.final-journey-inner {
+  position: relative;
+  z-index: 2;
+
+  width: min(88%, 950px);
+
+  margin: 0 auto;
+}
+
+
+/* SYMBOL */
+
+.final-journey-symbol {
+  width: 68px;
+  height: 68px;
+
+  margin: 0 auto 28px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid rgba(179, 151, 92, 0.4);
+  border-radius: 50%;
+
+  color: var(--gold);
+
+  font-family: var(--serif);
+  font-size: 28px;
+}
+
+
+/* LABEL */
+
+.final-journey-label {
+  display: block;
+
+  margin-bottom: 24px;
+
+  color: var(--gold);
+
+  font-size: 9px;
+  font-weight: 600;
+
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+}
+
+
+/* TITLE */
+
+.final-journey h2 {
+  color: var(--forest-deep);
+
+  font-family: var(--serif);
+  font-size: clamp(47px, 5.4vw, 76px);
+  font-weight: 400;
+
+  line-height: 1;
+  letter-spacing: -0.03em;
+}
+
+.final-journey h2 em {
+  color: var(--gold);
+
+  font-weight: 400;
+}
+
+
+/* DESCRIPTION */
+
+.final-journey > .final-journey-inner > p {
+  max-width: 650px;
+
+  margin: 31px auto 0;
+
+  color: var(--muted);
+
+  font-size: 13px;
+  font-weight: 300;
+
+  line-height: 1.9;
+}
+
+
+/* ACTIONS */
+
+.final-journey-actions {
+  margin-top: 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 34px;
+}
+
+.final-primary-button {
+  min-height: 52px;
+
+  padding: 0 31px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  background: var(--forest);
+  border: 1px solid var(--forest);
+
+  color: white;
+
+  font-size: 9px;
+  font-weight: 600;
+
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+.final-primary-button:hover {
+  background: var(--forest-deep);
+
+  transform: translateY(-2px);
+}
+
+.final-secondary-link {
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+
+  padding-bottom: 6px;
+
+  border-bottom: 1px solid var(--gold-light);
+
+  color: var(--forest);
+
+  font-size: 9px;
+  font-weight: 600;
+
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.final-secondary-link span {
+  color: var(--gold);
+
+  font-size: 18px;
+
+  transition: transform 0.3s ease;
+}
+
+.final-secondary-link:hover span {
+  transform: translateX(6px);
+}
+
+
+/* =========================================================
+   FINAL CTA RESPONSIVE
+========================================================= */
+
+@media (max-width: 600px) {
+
+  .final-journey {
+    padding: 100px 0 110px;
+  }
+
+  .final-journey h2 {
+    font-size: 43px;
+  }
+
+  .final-journey-actions {
+    flex-direction: column;
+
+    gap: 25px;
+  }
+
+}
+

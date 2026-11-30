@@ -269,3 +269,46 @@
     font-size: 25px;
   }
 }
+
+
+/* FOOTER PHONE AND CONTACT OVERRIDES */
+
+.footer-phone {
+  margin-top: 8px;
+
+  color: var(--gold-light) !important;
+
+  font-family: var(--sans) !important;
+  font-size: 10px !important;
+  font-weight: 500;
+
+  letter-spacing: 0.06em;
+}
+
+.footer-phone:hover {
+  color: white !important;
+}
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+.footer-brand-subtitle,
+.footer-heading,
+.footer-bottom {
+
+  font-size: 11px;
+}
+
+.footer-brand-copy {
+
+  font-size: 13px;
+  line-height: 1.75;
+}
+
+.footer-phone {
+
+  font-size: 12px !important;
+}
+
+
