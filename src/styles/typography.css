@@ -4,12 +4,7 @@
    Increase actual reading/body copy.
 ========================================================= */
 
-:root {
-  --readable-text: #575c57;
-  --body-copy-size: 16px;
-  --body-copy-weight: 400;
-  --body-copy-line: 1.8;
-}
+
 
 
 /* =========================================================
@@ -163,26 +158,13 @@
    MOBILE
 ========================================================= */
 
-@media (max-width: 600px) {
 
-  :root {
-    --body-copy-size: 16px;
-  }
-
-}
 
   /* =========================================================
    TYPOGRAPHY HIERARCHY — SECONDARY TEXT
 ========================================================= */
 
-:root {
-  --text-body: 16px;
-  --text-supporting: 14px;
-  --text-caption: 14px;
-  --text-ui: 14px;
-  --text-label: 11px;
-  --text-micro: 11px;
-}
+
 
 
 /* =========================================================
@@ -278,27 +260,6 @@
 
 
 /* =========================================================
-   LINKS / BUTTONS
-========================================================= */
-
-.header-cta,
-.button-primary,
-.button-text,
-
-.program-link,
-.audience-link,
-.story-link,
-
-.final-primary-button,
-.final-secondary-link,
-.giving-back-link,
-.journey-send {
-
-  font-size: var(--text-ui);
-}
-
-
-/* =========================================================
    HERO + DECORATIVE SUPPORTING TEXT
 ========================================================= */
 
@@ -371,14 +332,7 @@
 
 @media (max-width: 600px) {
 
-  :root {
-  --text-body: 16px;
-  --text-supporting: 14px;
-  --text-caption: 14px;
-  --text-ui: 14px;
-  --text-label: 11px;
-  --text-micro: 11px;
-  }
+  
 
   .hero-eyebrow,
   .philosophy-label,

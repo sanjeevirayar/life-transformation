@@ -3,10 +3,8 @@
 @import "./styles/variables.css";
 @import "./styles/reset.css";
 
-@import "./pages/Home.sections.css";
-@import "./pages/HerStory.gallery.css";
-@import "./pages/Home.giving-back.css";
 @import "./styles/journey-cta.css";
+@import "./pages/Home.css";
 @import "./pages/Approach.css";
 @import "./pages/Programs.css";
 @import "./pages/Women.css";
@@ -20,4 +18,3 @@
 @import "./styles/buttons.css";
 @import "./styles/typography-labels.css";
 
-@import "./pages/Home.overrides.css";

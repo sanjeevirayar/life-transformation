@@ -5,37 +5,55 @@
 ========================================================= */
 
 :root {
-  /* Background Colours */
+
+  /* BACKGROUND COLOURS */
 
   --ivory: #f8f4ec;
   --ivory-light: #fdfbf7;
 
-  /* Text Colours */
+  /* TEXT COLOURS */
 
   --charcoal: #292b28;
   --muted: #6d706b;
+  --readable-text: #575c57;
 
-  /* Primary Brand Colours */
+  /* PRIMARY BRAND COLOURS */
 
   --forest: #34473d;
   --forest-deep: #25352e;
 
-  /* Accent Colours */
+  /* ACCENT COLOURS */
 
   --gold: #b3975c;
   --gold-light: #d5c299;
 
-  /* Secondary Colours */
+  /* SECONDARY COLOURS */
 
   --blush: #eadcd8;
   --blush-soft: #f4e9e5;
 
-  /* Borders */
+  /* BORDERS */
 
   --border: rgba(52, 71, 61, 0.14);
 
-  /* Font Families */
+  /* FONT FAMILIES */
 
   --serif: "Cormorant Garamond", Georgia, serif;
   --sans: "Manrope", Arial, sans-serif;
+
+  /* BODY COPY */
+
+  --body-copy-size: 16px;
+  --body-copy-weight: 400;
+  --body-copy-line: 1.8;
+
+  /* TYPOGRAPHY HIERARCHY */
+
+  --text-body: 16px;
+  --text-supporting: 14px;
+  --text-caption: 14px;
+  --text-ui: 14px;
+  --text-label: 11px;
+  --text-micro: 11px;
+
 }
