@@ -1,0 +1,221 @@
+/* =========================================================
+   FINAL JOURNEY CTA
+========================================================= */
+
+.final-journey {
+  position: relative;
+
+  padding: 145px 0 150px;
+
+  overflow: hidden;
+
+  background:
+    linear-gradient(
+      135deg,
+      #f8f1e8 0%,
+      #fdfaf5 50%,
+      #f3e7e2 100%
+    );
+
+  text-align: center;
+}
+
+.final-journey::before {
+  content: "";
+
+  position: absolute;
+
+  width: 520px;
+  height: 520px;
+
+  top: -330px;
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  border: 1px solid rgba(179, 151, 92, 0.14);
+  border-radius: 50%;
+}
+
+.final-journey-inner {
+  position: relative;
+  z-index: 2;
+
+  width: min(88%, 950px);
+
+  margin: 0 auto;
+}
+
+
+/* SYMBOL */
+
+.final-journey-symbol {
+  width: 68px;
+  height: 68px;
+
+  margin: 0 auto 28px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid rgba(179, 151, 92, 0.4);
+  border-radius: 50%;
+
+  color: var(--gold);
+
+  font-family: var(--serif);
+  font-size: 28px;
+}
+
+
+/* LABEL */
+
+.final-journey-label {
+  display: block;
+
+  margin-bottom: 24px;
+
+  color: var(--gold);
+
+  font-size: 9px;
+  font-weight: 600;
+
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+}
+
+
+/* TITLE */
+
+.final-journey h2 {
+  color: var(--forest-deep);
+
+  font-family: var(--serif);
+  font-size: clamp(47px, 5.4vw, 76px);
+  font-weight: 400;
+
+  line-height: 1;
+  letter-spacing: -0.03em;
+}
+
+.final-journey h2 em {
+  color: var(--gold);
+
+  font-weight: 400;
+}
+
+
+/* DESCRIPTION */
+
+.final-journey > .final-journey-inner > p {
+  max-width: 650px;
+
+  margin: 31px auto 0;
+
+  color: var(--muted);
+
+  font-size: 13px;
+  font-weight: 300;
+
+  line-height: 1.9;
+}
+
+
+/* ACTIONS */
+
+.final-journey-actions {
+  margin-top: 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 34px;
+}
+
+.final-primary-button {
+  min-height: 52px;
+
+  padding: 0 31px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  background: var(--forest);
+  border: 1px solid var(--forest);
+
+  color: white;
+
+  font-size: 9px;
+  font-weight: 600;
+
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+.final-primary-button:hover {
+  background: var(--forest-deep);
+
+  transform: translateY(-2px);
+}
+
+.final-secondary-link {
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+
+  padding-bottom: 6px;
+
+  border-bottom: 1px solid var(--gold-light);
+
+  color: var(--forest);
+
+  font-size: 9px;
+  font-weight: 600;
+
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.final-secondary-link span {
+  color: var(--gold);
+
+  font-size: 18px;
+
+  transition: transform 0.3s ease;
+}
+
+.final-secondary-link:hover span {
+  transform: translateX(6px);
+}
+
+
+/* =========================================================
+   FINAL CTA RESPONSIVE
+========================================================= */
+
+@media (max-width: 600px) {
+
+  .final-journey {
+    padding: 100px 0 110px;
+  }
+
+  .final-journey h2 {
+    font-size: 43px;
+  }
+
+  .final-journey-actions {
+    flex-direction: column;
+
+    gap: 25px;
+  }
+
+}
+

@@ -1,6 +1,12 @@
-@import "./styles/legacy-base.css";
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600&display=swap");
+
+@import "./styles/variables.css";
+@import "./styles/reset.css";
+
 @import "./pages/Home.sections.css";
-@import "./styles/legacy-before-approach.css";
+@import "./pages/HerStory.gallery.css";
+@import "./pages/Home.giving-back.css";
+@import "./styles/journey-cta.css";
 @import "./pages/Approach.css";
 @import "./pages/Programs.css";
 @import "./pages/Women.css";
