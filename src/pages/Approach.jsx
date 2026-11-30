@@ -173,7 +173,7 @@ function Approach() {
                   ♡
                 </div>
 
-                <h3>Heart</h3>
+                <h3>Emotion</h3>
 
                 <p>
                   Exploring devotion, emotional openness,
@@ -201,7 +201,7 @@ function Approach() {
                   ✦
                 </div>
 
-                <h3>Inner Self</h3>
+                <h3>Energy</h3>
 
                 <p>
                   Turning attention inward through stillness,

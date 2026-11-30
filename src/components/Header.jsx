@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
+import "./Header.css";
 
 function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -7,7 +8,7 @@ function Header() {
   return (
     <>
       <div className="spiritual-greeting">
-        Sadhguruvey Namaha | Hare Krishna 
+        Sadhguruvey Namaha | Hare Krishna
       </div>
 
       <header className="site-header">
@@ -16,12 +17,15 @@ function Header() {
           <Link to="/" className="brand">
             <img
               src="/images/jigna-logo.png"
-              alt="Jigna Thakkar"
+              alt="Awaken the Krishna Within"
               className="brand-logo"
             />
 
             <div className="brand-copy">
-              <span className="brand-name">Jigna Thakkar</span>
+              <span className="brand-name">
+                Awaken the Krishna Within
+              </span>
+
               <span className="brand-subtitle">
                 Conscious Living & Inner Transformation
               </span>

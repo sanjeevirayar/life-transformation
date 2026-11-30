@@ -1,6 +1,9 @@
+
 import { Link } from "react-router-dom";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
+import JourneyPreview from "../components/JourneyPreview";
+import "./Home.css";
 
 function Home() {
   return (
@@ -8,20 +11,16 @@ function Home() {
       <Header />
 
       <main>
-        <section className="hero">
+        {/* =====================================================
+            HERO
+        ===================================================== */}
 
-          {/* Soft background elements */}
+        <section className="hero">
           <div className="hero-glow hero-glow-one"></div>
           <div className="hero-glow hero-glow-two"></div>
 
           <div className="hero-inner">
-
-            {/* =========================
-                HERO CONTENT
-            ========================== */}
-
             <div className="hero-content">
-
               <div className="hero-eyebrow">
                 <span></span>
                 Transformation Begins Within
@@ -44,7 +43,6 @@ function Home() {
               </p>
 
               <div className="hero-actions">
-
                 <Link
                   to="/programs"
                   className="button button-primary"
@@ -59,20 +57,11 @@ function Home() {
                   Discover Our Approach
                   <span>→</span>
                 </Link>
-
               </div>
-
             </div>
 
-
-            {/* =========================
-                HERO VISUAL
-            ========================== */}
-
             <div className="hero-visual">
-
               <div className="hero-emblem-wrap">
-
                 <div className="hero-circle-text">
                   <span>AWAKEN</span>
                   <span>•</span>
@@ -90,37 +79,28 @@ function Home() {
                 />
 
                 <div className="hero-emblem-caption">
-
                   <span className="caption-line"></span>
-
                   <p>
-                    Body <b>•</b> Mind <b>•</b> Heart <b>•</b> Self
+                    Body <b>•</b> Mind <b>•</b> Emotion <b>•</b> Energies
                   </p>
-
                   <span className="caption-line"></span>
-
                 </div>
-
               </div>
-
             </div>
-
           </div>
 
           <div className="hero-scroll">
             <span></span>
             Explore
           </div>
-
         </section>
+
         {/* =====================================================
-    PHILOSOPHY INTRO
-===================================================== */}
+            PHILOSOPHY INTRO
+        ===================================================== */}
 
         <section className="philosophy-intro">
-
           <div className="philosophy-intro-inner">
-
             <div className="philosophy-label">
               <span></span>
               A Journey Inward
@@ -131,11 +111,12 @@ function Home() {
               <br />
               isn't another answer.
               <br />
-              <em>It's a deeper understanding of ourselves.</em>
+              <em>
+                It's a deeper understanding of ourselves.
+              </em>
             </h2>
 
             <div className="philosophy-copy">
-
               <p>
                 Life can leave us carrying fear, confusion, emotional
                 heaviness, self-doubt, relationship struggles or simply
@@ -154,7 +135,6 @@ function Home() {
                 your inner strength and live with greater awareness,
                 balance and purpose.
               </p>
-
             </div>
 
             <div className="philosophy-signature">
@@ -162,24 +142,16 @@ function Home() {
               Transformation begins within
               <span></span>
             </div>
-
           </div>
-
         </section>
 
-
         {/* =====================================================
-    FOUR YOGIC PATHS
-===================================================== */}
+            FOUR YOGIC PATHS
+        ===================================================== */}
 
         <section className="four-paths">
-
           <div className="four-paths-inner">
-
-            {/* HEADER */}
-
             <div className="four-paths-header">
-
               <div className="four-paths-label">
                 <span></span>
                 The Yogic Paths
@@ -196,202 +168,126 @@ function Home() {
                 Together, they offer a way to live with greater awareness,
                 devotion, understanding and conscious action.
               </p>
-
             </div>
 
-
-            {/* =====================================================
-        PATH GRID
-    ===================================================== */}
-
             <div className="paths-grid">
-
-
-              {/* KARMA */}
+              {/* KARMA YOGA */}
 
               <article className="path-card">
-
                 <div className="path-top">
-
-                  <span className="path-number">
-                    01
-                  </span>
-
-                  <div className="path-mark">
-                    ✦
-                  </div>
-
+                  <span className="path-number">01</span>
                 </div>
 
-                <h3>
-                  Karma Yoga
-                </h3>
+                <h3>Karma Yoga</h3>
 
                 <span className="path-subtitle">
                   The Path of Conscious Action
                 </span>
 
                 <p>
-                  Karma Yoga is the practice of bringing awareness
-                  into what we do. It encourages responsibility,
-                  service and action without becoming consumed by
-                  the outcome.
+                  If you can joyfully involve yourself in any activity,
+                  that is Karma Yoga. If you do it with great effort,
+                  only karma will come, no yoga will happen!
                 </p>
 
                 <div className="path-focus">
-
                   <span>Action</span>
                   <span>Service</span>
                   <span>Responsibility</span>
                   <span>Purpose</span>
-
                 </div>
-
               </article>
 
-
-              {/* JNANA */}
+              {/* JNANA YOGA */}
 
               <article className="path-card">
-
                 <div className="path-top">
-
-                  <span className="path-number">
-                    02
-                  </span>
-
-                  <div className="path-mark">
-                    ◇
-                  </div>
-
+                  <span className="path-number">02</span>
                 </div>
 
-                <h3>
-                  Jnana Yoga
-                </h3>
+                <h3>Jnana Yoga</h3>
 
                 <span className="path-subtitle">
                   The Path of Knowing
                 </span>
 
                 <p>
-                  Jnana Yoga invites inquiry into the nature of the self.
-                  Through reflection, awareness and wisdom, it encourages
-                  us to question, understand and see life more clearly.
+                  "What I know, I know. What I do not know,
+                  I do not know." This is Gnana.
                 </p>
 
                 <div className="path-focus">
-
                   <span>Inquiry</span>
                   <span>Wisdom</span>
                   <span>Reflection</span>
                   <span>Understanding</span>
-
                 </div>
-
               </article>
 
-
-              {/* KRIYA */}
+              {/* KRIYA YOGA */}
 
               <article className="path-card">
-
                 <div className="path-top">
-
-                  <span className="path-number">
-                    03
-                  </span>
-
-                  <div className="path-mark">
-                    ◌
-                  </div>
-
+                  <span className="path-number">03</span>
                 </div>
 
-                <h3>
-                  Kriya Yoga
-                </h3>
+                <h3>Kriya Yoga</h3>
 
                 <span className="path-subtitle">
                   The Path of Inner Practice
                 </span>
 
                 <p>
-                  Through disciplined inner practices, Kriya creates
-                  space for deeper awareness, stillness and observation,
-                  allowing us to experience life beyond habitual patterns.
+                  With the path of Kriya, you are not only seeking
+                  realization, you also want to know the mechanics
+                  of life-making.
                 </p>
 
                 <div className="path-focus">
-
                   <span>Practice</span>
                   <span>Awareness</span>
                   <span>Silence</span>
                   <span>Stillness</span>
-
                 </div>
-
               </article>
 
-
-              {/* BHAKTI */}
+              {/* BHAKTI YOGA */}
 
               <article className="path-card">
-
                 <div className="path-top">
-
-                  <span className="path-number">
-                    04
-                  </span>
-
-                  <div className="path-mark">
-                    ♡
-                  </div>
-
+                  <span className="path-number">04</span>
                 </div>
 
-                <h3>
-                  Bhakti Yoga
-                </h3>
+                <h3>Bhakti Yoga</h3>
 
                 <span className="path-subtitle">
                   The Path of Devotion
                 </span>
 
                 <p>
-                  A journey of love, surrender and connection.
-                  Bhakti invites us to soften the heart and experience
-                  devotion as a way of moving beyond the limitations
-                  of the individual self.
+                  If you use your emotions and try to reach the
+                  ultimate, we call this Bhakti Yoga. That means
+                  the path of devotion.
                 </p>
 
                 <div className="path-focus">
-
                   <span>Devotion</span>
                   <span>Love</span>
                   <span>Mantra</span>
                   <span>Connection</span>
-
                 </div>
-
               </article>
-
-
             </div>
-
           </div>
-
         </section>
+
         {/* =====================================================
-    PROGRAM JOURNEYS
-===================================================== */}
+            PROGRAM JOURNEYS
+        ===================================================== */}
 
         <section className="program-journeys">
-
           <div className="program-journeys-inner">
-
             <div className="programs-header">
-
               <div className="programs-label">
                 <span></span>
                 Guided Experiences
@@ -409,27 +305,18 @@ function Home() {
                 transformation, but to create the right space for awareness,
                 clarity and meaningful change.
               </p>
-
             </div>
 
-
             <div className="programs-grid">
+              {/* 3 DAY PROGRAM */}
 
-              {/* 3 DAY */}
               <article className="program-card">
-
                 <div className="program-card-top">
-
                   <span className="program-index">01</span>
-
-                  <span className="program-duration">
-                    3 Days
-                  </span>
-
+                  <span className="program-duration">3 Days</span>
                 </div>
 
                 <div className="program-card-content">
-
                   <span className="program-overline">
                     A Moment To Pause
                   </span>
@@ -447,7 +334,6 @@ function Home() {
                   </p>
 
                   <div className="program-focus">
-
                     <div>
                       <span>Day 01</span>
                       <p>Understand</p>
@@ -462,34 +348,24 @@ function Home() {
                       <span>Day 03</span>
                       <p>Realign</p>
                     </div>
-
                   </div>
-
                 </div>
 
                 <a href="/programs" className="program-link">
                   Explore Reset
                   <span>→</span>
                 </a>
-
               </article>
 
+              {/* 7 DAY PROGRAM */}
 
-              {/* 7 DAY */}
               <article className="program-card">
-
                 <div className="program-card-top">
-
                   <span className="program-index">02</span>
-
-                  <span className="program-duration">
-                    7 Days
-                  </span>
-
+                  <span className="program-duration">7 Days</span>
                 </div>
 
                 <div className="program-card-content">
-
                   <span className="program-overline">
                     A Deeper Journey
                   </span>
@@ -513,32 +389,23 @@ function Home() {
                     <span>Bhakti & Karma</span>
                     <span>Integration</span>
                   </div>
-
                 </div>
 
                 <a href="/programs" className="program-link">
                   Explore Reconnect
                   <span>→</span>
                 </a>
-
               </article>
 
+              {/* 21 DAY PROGRAM */}
 
-              {/* 21 DAY */}
               <article className="program-card program-card-featured">
-
                 <div className="program-card-top">
-
                   <span className="program-index">03</span>
-
-                  <span className="program-duration">
-                    21 Days
-                  </span>
-
+                  <span className="program-duration">21 Days</span>
                 </div>
 
                 <div className="program-card-content">
-
                   <span className="program-overline">
                     A Practice For Life
                   </span>
@@ -556,7 +423,6 @@ function Home() {
                   </p>
 
                   <div className="program-phases">
-
                     <div>
                       <span>Week 01</span>
                       <strong>Awareness</strong>
@@ -571,34 +437,24 @@ function Home() {
                       <span>Week 03</span>
                       <strong>Integration</strong>
                     </div>
-
                   </div>
-
                 </div>
 
                 <a href="/programs" className="program-link">
                   Explore Transform
                   <span>→</span>
                 </a>
-
               </article>
 
+              {/* PERSONAL JOURNEY */}
 
-              {/* 1:1 */}
               <article className="program-card personal-program">
-
                 <div className="program-card-top">
-
                   <span className="program-index">04</span>
-
-                  <span className="program-duration">
-                    1 : 1
-                  </span>
-
+                  <span className="program-duration">1 : 1</span>
                 </div>
 
                 <div className="program-card-content">
-
                   <span className="program-overline">
                     Just For You
                   </span>
@@ -616,7 +472,6 @@ function Home() {
                   </p>
 
                   <div className="personal-steps">
-
                     <span>Discover</span>
                     <i>→</i>
                     <span>Understand</span>
@@ -624,47 +479,33 @@ function Home() {
                     <span>Practice</span>
                     <i>→</i>
                     <span>Integrate</span>
-
                   </div>
-
                 </div>
 
                 <a href="/programs" className="program-link">
                   Explore Personal Journey
                   <span>→</span>
                 </a>
-
               </article>
-
             </div>
 
-
             <div className="programs-note">
-
               <span></span>
-
               <p>
                 Every journey is an invitation to begin where you are.
               </p>
-
               <span></span>
-
             </div>
-
           </div>
-
         </section>
 
         {/* =====================================================
-    WHO THIS IS FOR
-===================================================== */}
+            WHO THIS IS FOR
+        ===================================================== */}
 
         <section className="audience-section">
-
           <div className="audience-section-inner">
-
             <div className="audience-heading">
-
               <div className="audience-label">
                 <span></span>
                 Two Journeys
@@ -681,24 +522,15 @@ function Home() {
                 The intention remains the same — to create a space for
                 awareness, confidence, clarity and conscious growth.
               </p>
-
             </div>
 
-
             <div className="audience-grid">
-
-              {/* =====================================================
-          WOMEN
-      ===================================================== */}
+              {/* WOMEN */}
 
               <article className="audience-card audience-women">
-
-                <div className="audience-card-number">
-                  01
-                </div>
+                <div className="audience-card-number">01</div>
 
                 <div className="audience-card-content">
-
                   <span className="audience-overline">
                     For Women
                   </span>
@@ -717,19 +549,16 @@ function Home() {
                   </p>
 
                   <div className="audience-focus">
-
                     <span>Emotional Clarity</span>
                     <span>Self-Understanding</span>
                     <span>Confidence</span>
                     <span>Relationships</span>
                     <span>Inner Balance</span>
                     <span>Purpose</span>
-
                   </div>
 
                   <div className="audience-message">
                     <span></span>
-
                     <p>
                       Understand • Release • Reconnect • Realign
                     </p>
@@ -742,24 +571,15 @@ function Home() {
                     Explore the Women's Journey
                     <span>→</span>
                   </Link>
-
                 </div>
-
               </article>
 
-
-              {/* =====================================================
-          YOUNG MINDS
-      ===================================================== */}
+              {/* YOUNG MINDS */}
 
               <article className="audience-card audience-young">
-
-                <div className="audience-card-number">
-                  02
-                </div>
+                <div className="audience-card-number">02</div>
 
                 <div className="audience-card-content">
-
                   <span className="audience-overline">
                     For Young Minds • Ages 5–15
                   </span>
@@ -767,7 +587,7 @@ function Home() {
                   <h3>
                     Strong roots.
                     <br />
-                    <em>Open hearts. Confident minds.</em>
+                    <em>Open hearts. Clearer minds.</em>
                   </h3>
 
                   <p className="audience-description">
@@ -778,19 +598,16 @@ function Home() {
                   </p>
 
                   <div className="audience-focus">
-
                     <span>Confidence</span>
                     <span>Emotional Expression</span>
                     <span>Focus</span>
                     <span>Creativity</span>
                     <span>Values</span>
                     <span>Self-Awareness</span>
-
                   </div>
 
                   <div className="audience-message">
                     <span></span>
-
                     <p>
                       Know Myself • Calm Myself • Express Myself • Grow
                     </p>
@@ -803,30 +620,20 @@ function Home() {
                     Explore Young Minds
                     <span>→</span>
                   </Link>
-
                 </div>
-
               </article>
-
             </div>
-
           </div>
-
         </section>
+
         {/* =====================================================
-    HER STORY PREVIEW
-===================================================== */}
+            HER STORY PREVIEW
+        ===================================================== */}
 
         <section className="story-preview">
-
           <div className="story-preview-inner">
-
-            {/* IMAGE SIDE */}
-
             <div className="story-image-side">
-
               <div className="story-image-wrap">
-
                 <img
                   src="/images/jigna-portrait.png"
                   alt="Jigna Thakkar"
@@ -837,16 +644,10 @@ function Home() {
                   <span>Since 2019</span>
                   A journey inward
                 </div>
-
               </div>
-
             </div>
 
-
-            {/* CONTENT SIDE */}
-
             <div className="story-content">
-
               <div className="story-label">
                 <span></span>
                 Her Journey
@@ -864,17 +665,12 @@ function Home() {
                 to understand herself and experience life more consciously.
               </p>
 
-
               {/* MILESTONE 01 */}
 
               <div className="story-milestone">
-
-                <span className="story-year">
-                  2019
-                </span>
+                <span className="story-year">2019</span>
 
                 <div>
-
                   <h3>Four personal vows</h3>
 
                   <p>
@@ -887,22 +683,15 @@ function Home() {
                     What began as a personal commitment became the
                     beginning of a deeper spiritual journey.
                   </p>
-
                 </div>
-
               </div>
-
 
               {/* MILESTONE 02 */}
 
               <div className="story-milestone">
-
-                <span className="story-year">
-                  2022
-                </span>
+                <span className="story-year">2022</span>
 
                 <div>
-
                   <h3>A deeper journey into sadhana</h3>
 
                   <p>
@@ -910,22 +699,17 @@ function Home() {
                     practices through Isha, including Inner Engineering,
                     Hatha Yoga, BSP, Shoonya and Samyama.
                   </p>
-
                 </div>
-
               </div>
-
 
               {/* MILESTONE 03 */}
 
               <div className="story-milestone">
-
                 <span className="story-year">
                   8 Months
                 </span>
 
                 <div>
-
                   <h3>Living the practice</h3>
 
                   <p>
@@ -934,22 +718,15 @@ function Home() {
                     giving herself the space to live, practise and
                     explore the inner journey more deeply.
                   </p>
-
                 </div>
-
               </div>
-
 
               {/* MILESTONE 04 */}
 
               <div className="story-milestone story-milestone-last">
-
-                <span className="story-year">
-                  Today
-                </span>
+                <span className="story-year">Today</span>
 
                 <div>
-
                   <h3>From seeking to service</h3>
 
                   <p>
@@ -958,11 +735,8 @@ function Home() {
                     self-exploration — with a growing intention to share
                     what she has learned in service of others.
                   </p>
-
                 </div>
-
               </div>
-
 
               <Link
                 to="/her-story"
@@ -971,40 +745,37 @@ function Home() {
                 Discover Her Full Story
                 <span>→</span>
               </Link>
-
             </div>
-
           </div>
-
         </section>
 
         {/* =====================================================
-    GIVING BACK
-===================================================== */}
+            NEW SECTION — JOURNEY & CERTIFICATES
+        ===================================================== */}
+
+        <JourneyPreview />
+
+        {/* =====================================================
+            GIVING BACK
+        ===================================================== */}
 
         <section className="giving-back">
-
           <div className="giving-back-inner">
-
             <div className="giving-back-label">
               <span></span>
               Giving Back
             </div>
 
             <div className="giving-back-grid">
-
               <div className="giving-back-heading">
-
                 <h2>
                   Growth that
                   <br />
                   <em>gives back.</em>
                 </h2>
-
               </div>
 
               <div className="giving-back-content">
-
                 <p className="giving-back-lead">
                   For Jigna, transformation is not only about
                   personal growth. It is also about becoming
@@ -1027,7 +798,6 @@ function Home() {
                 </p>
 
                 <div className="giving-back-quote">
-
                   <span className="giving-quote-mark">
                     “
                   </span>
@@ -1036,7 +806,6 @@ function Home() {
                     What we receive through life can become
                     something we learn to give back.
                   </p>
-
                 </div>
 
                 <Link
@@ -1046,22 +815,17 @@ function Home() {
                   Discover the Giving Back Vision
                   <span>→</span>
                 </Link>
-
               </div>
-
             </div>
-
           </div>
-
         </section>
+
         {/* =====================================================
-    FINAL CTA
-===================================================== */}
+            FINAL CTA
+        ===================================================== */}
 
         <section className="final-journey">
-
           <div className="final-journey-inner">
-
             <div className="final-journey-symbol">
               ॐ
             </div>
@@ -1075,7 +839,9 @@ function Home() {
               <br />
               when everything is perfect.
               <br />
-              <em>It begins when you choose to look within.</em>
+              <em>
+                It begins when you choose to look within.
+              </em>
             </h2>
 
             <p>
@@ -1085,7 +851,6 @@ function Home() {
             </p>
 
             <div className="final-journey-actions">
-
               <Link
                 to="/contact"
                 className="final-primary-button"
@@ -1100,13 +865,11 @@ function Home() {
                 Explore the Programs
                 <span>→</span>
               </Link>
-
             </div>
-
           </div>
-
         </section>
       </main>
+
       <Footer />
     </>
   );

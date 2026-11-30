@@ -64,7 +64,7 @@ function Contact() {
       if (!response.ok) {
         throw new Error(
           data.message ||
-            "Unable to send your enquiry."
+          "Unable to send your enquiry."
         );
       }
 
@@ -80,7 +80,7 @@ function Contact() {
 
       setError(
         err.message ||
-          "Something went wrong. Please try again."
+        "Something went wrong. Please try again."
       );
     } finally {
       setLoading(false);
@@ -203,6 +203,20 @@ function Contact() {
                     </strong>
                   </div>
 
+                </a>
+
+                <a
+                  href="mailto:jignav2211@gmail.com"
+                  className="journey-phone journey-email"
+                >
+                  <div className="journey-phone-icon">
+                    ✉
+                  </div>
+
+                  <div>
+                    <small>Email Jigna</small>
+                    <strong>jignav2211@gmail.com</strong>
+                  </div>
                 </a>
 
               </div>

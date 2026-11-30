@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import "./Footer.css";
 
 function Footer() {
   return (
@@ -13,12 +14,12 @@ function Footer() {
           <Link to="/" className="footer-logo-wrap">
             <img
               src="/images/jigna-logo.png"
-              alt="Jigna Thakkar"
+              alt="Awaken the Krishna Within"
               className="footer-logo"
             />
           </Link>
 
-          <h3>Jigna Thakkar</h3>
+          <h3>Awaken the Krishna Within</h3>
 
           <p className="footer-brand-subtitle">
             Conscious Living & Inner Transformation
@@ -116,7 +117,7 @@ function Footer() {
       <div className="footer-bottom">
 
         <span>
-          © {new Date().getFullYear()} Jigna Thakkar
+          © {new Date().getFullYear()} Awaken the Krishna Within
         </span>
 
         <div className="footer-bottom-center">

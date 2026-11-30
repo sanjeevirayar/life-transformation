@@ -61,198 +61,6 @@ textarea {
 }
 
 
-/* =========================================================
-   GREETING BAR
-========================================================= */
-
-.spiritual-greeting {
-  height: 34px;
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  background: var(--forest-deep);
-  color: rgba(255, 255, 255, 0.85);
-
-  font-family: var(--serif);
-  font-size: 14px;
-  font-style: italic;
-  letter-spacing: 0.08em;
-}
-
-
-/* =========================================================
-   HEADER
-========================================================= */
-
-.site-header {
-  position: relative;
-  z-index: 100;
-
-  width: 100%;
-
-  background: rgba(248, 244, 236, 0.94);
-  border-bottom: 1px solid var(--border);
-
-  backdrop-filter: blur(14px);
-}
-
-.header-inner {
-  width: min(94%, 1440px);
-  min-height: 92px;
-
-  margin: 0 auto;
-
-  display: grid;
-  grid-template-columns: 1fr auto 1fr;
-  align-items: center;
-  gap: 32px;
-}
-
-
-/* =========================================================
-   BRAND
-========================================================= */
-
-.brand {
-  display: inline-flex;
-  align-items: center;
-  gap: 14px;
-
-  width: max-content;
-}
-
-.brand-logo {
-  width: 62px;
-  height: 62px;
-
-  object-fit: contain;
-}
-
-.brand-copy {
-  display: flex;
-  flex-direction: column;
-}
-
-.brand-name {
-  font-family: var(--serif);
-
-  font-size: 20px;
-  font-weight: 500;
-
-  line-height: 1;
-  letter-spacing: 0.045em;
-
-  text-transform: uppercase;
-}
-
-.brand-subtitle {
-  margin-top: 6px;
-
-  color: var(--muted);
-
-  font-size: 8px;
-  font-weight: 500;
-
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
-}
-
-/* =========================================================
-   NAVIGATION
-========================================================= */
-
-.main-nav {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: clamp(18px, 2vw, 34px);
-}
-
-.main-nav a {
-  position: relative;
-
-  color: #454943;
-
-  font-size: 12px;
-  font-weight: 500;
-  letter-spacing: 0.035em;
-
-  white-space: nowrap;
-}
-
-.main-nav a::after {
-  content: "";
-
-  position: absolute;
-  left: 0;
-  bottom: -7px;
-
-  width: 0;
-  height: 1px;
-
-  background: var(--gold);
-
-  transition: width 0.3s ease;
-}
-
-.main-nav a:hover::after {
-  width: 100%;
-}
-
-
-/* =========================================================
-   HEADER ACTION
-========================================================= */
-
-.header-actions {
-  display: flex;
-  justify-content: flex-end;
-  align-items: center;
-  gap: 18px;
-}
-
-.header-cta {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-
-  min-height: 43px;
-
-  padding: 0 21px;
-
-  border: 1px solid var(--forest);
-
-  color: var(--forest);
-
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-
-  transition:
-    background 0.3s ease,
-    color 0.3s ease;
-}
-
-.header-cta:hover {
-  background: var(--forest);
-  color: white;
-}
-
-.menu-toggle {
-  display: none;
-
-  border: none;
-  background: transparent;
-
-  color: var(--charcoal);
-
-  font-size: 25px;
-  cursor: pointer;
-}
-
 
 /* =========================================================
    HERO
@@ -1105,16 +913,74 @@ textarea {
 }
 
 .path-card {
+  position: relative;
+  isolation: isolate;
+
   min-height: 520px;
 
   padding: 38px 30px 42px;
 
   border-right: 1px solid var(--border);
 
+  overflow: hidden;
+
   transition:
     background 0.35s ease,
     transform 0.35s ease;
 }
+
+
+/* =====================================================
+   YOGA PATHS — DECORATIVE BACKGROUND IMAGES
+===================================================== */
+
+.path-card::before {
+  content: "";
+
+  position: absolute;
+
+  top: 18px;
+  right: -5px;
+
+  width: 180px;
+  height: 180px;
+
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+
+  opacity: 0.40;
+
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* KARMA YOGA */
+.path-card:nth-child(1)::before {
+  background-image: url("/images/yoga-paths/karma.png");
+}
+
+/* JNANA YOGA */
+.path-card:nth-child(2)::before {
+  background-image: url("/images/yoga-paths/jnana.png");
+}
+
+/* KRIYA YOGA */
+.path-card:nth-child(3)::before {
+  background-image: url("/images/yoga-paths/kriya.png");
+}
+
+/* BHAKTI YOGA */
+.path-card:nth-child(4)::before {
+  background-image: url("/images/yoga-paths/bhakti.png");
+}
+
+/* Keep text and icons above the illustrations */
+.path-card > * {
+  position: relative;
+  z-index: 1;
+}
+
 
 .path-card:first-child {
   border-left: 1px solid var(--border);
@@ -1146,23 +1012,6 @@ textarea {
   font-weight: 600;
 
   letter-spacing: 0.2em;
-}
-
-.path-mark {
-  width: 48px;
-  height: 48px;
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  border: 1px solid var(--gold-light);
-  border-radius: 50%;
-
-  color: var(--gold);
-
-  font-family: var(--serif);
-  font-size: 22px;
 }
 
 
@@ -1372,7 +1221,7 @@ textarea {
 ========================================================= */
 
 .program-journeys {
-  padding: 120px 0 120px;
+  padding: 120px 0 65px;
 
   background: var(--ivory-light);
 }
@@ -8860,6 +8709,120 @@ textarea {
   font-weight: 400;
 }
 
+/* =========================================================
+   DIRECT CONTACT CARD
+========================================================= */
+
+.journey-direct-card {
+  width: 100%;
+
+  border: 1px solid rgba(179, 151, 92, 0.28);
+}
+
+
+/* individual contact rows */
+
+.journey-direct-row {
+  display: flex;
+  align-items: center;
+
+  gap: 15px;
+
+  padding: 17px 18px;
+
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+
+.journey-direct-row + .journey-direct-row {
+  border-top: 1px solid rgba(179, 151, 92, 0.20);
+}
+
+
+.journey-direct-row:hover {
+  background: var(--blush-soft);
+}
+
+
+/* icon */
+
+.journey-direct-icon {
+  width: 42px;
+  height: 42px;
+
+  flex: 0 0 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid var(--gold-light);
+  border-radius: 50%;
+
+  color: var(--gold);
+
+  font-size: 14px;
+}
+
+
+/* text */
+
+.journey-direct-details {
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 4px;
+}
+
+
+.journey-direct-details small {
+  color: var(--muted);
+
+  font-size: 11px;
+  font-weight: 500;
+
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+
+.journey-direct-details strong {
+  color: var(--forest-deep);
+
+  font-family: var(--serif);
+
+  font-size: 21px;
+  font-weight: 400;
+
+  line-height: 1.25;
+}
+
+
+.journey-email-address {
+  overflow-wrap: anywhere;
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+  .journey-direct-row {
+    padding: 16px;
+  }
+
+
+  .journey-direct-details strong {
+    font-size: 18px;
+  }
+
+}
 
 /* =========================================================
    FORM CARD
@@ -8881,6 +8844,9 @@ textarea {
 .journey-contact-form {
   width: 100%;
 }
+.journey-email {
+  margin-top: 18px;
+}    
 
 
 /* =========================================================
@@ -9717,7 +9683,7 @@ textarea {
   --text-body: 16px;
   --text-supporting: 14px;
   --text-caption: 14px;
-  --text-ui: 8px;
+  --text-ui: 14px;
   --text-label: 11px;
   --text-micro: 11px;
 }
@@ -9936,7 +9902,7 @@ textarea {
   --text-body: 16px;
   --text-supporting: 14px;
   --text-caption: 14px;
-  --text-ui: 8px;
+  --text-ui: 14px;
   --text-label: 11px;
   --text-micro: 11px;
   }
@@ -9972,4 +9938,219 @@ textarea {
 
   line-height: 1.4;
   letter-spacing: 0.08em;
+}
+
+
+/* =========================================================
+   GLOBAL BUTTON TYPOGRAPHY
+========================================================= */
+
+
+/* =========================================================
+   GLOBAL BUTTON TYPOGRAPHY — REFINED
+========================================================= */
+
+.header-cta,
+.button-primary,
+.button-text,
+.program-link,
+.audience-link,
+.story-link,
+.final-primary-button,
+.final-secondary-link,
+.giving-back-link,
+.journey-send {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: 0.045em;
+}
+
+/* Boxed action buttons */
+
+.header-cta,
+.button-primary,
+.final-primary-button,
+.journey-send {
+  min-height: 44px;
+  padding: 11px 20px;
+  text-align: center;
+}
+
+/* Header-specific proportions */
+
+.header-cta {
+  min-height: 42px;
+  padding: 9px 18px;
+  white-space: nowrap;
+}
+
+/* Text-style action links */
+
+.button-text,
+.program-link,
+.audience-link,
+.story-link,
+.final-secondary-link,
+.giving-back-link {
+  font-size: 12px;
+  letter-spacing: 0.035em;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .header-cta,
+  .button-primary,
+  .button-text,
+  .program-link,
+  .audience-link,
+  .story-link,
+  .final-primary-button,
+  .final-secondary-link,
+  .giving-back-link,
+  .journey-send {
+    font-size: 12px;
+  }
+
+  .header-cta,
+  .button-primary,
+  .final-primary-button,
+  .journey-send {
+    min-height: 42px;
+    padding: 10px 17px;
+  }
+}
+
+/* =========================================================
+   GLOBAL SECTION LABEL TYPOGRAPHY
+========================================================= */
+
+.hero-eyebrow,
+.philosophy-label,
+.four-paths-label,
+.wisdom-label,
+.programs-label,
+.audience-label,
+.story-label,
+.giving-back-label,
+.final-journey-label,
+.inner-page-eyebrow,
+.approach-kicker,
+.return-within-label,
+.gita-label,
+.integration-label,
+.program-detail-label,
+.program-note-label,
+.women-return-label,
+.story-section-label,
+.story-influence-label,
+.giving-karma-label,
+.giving-intention-label,
+.journey-contact-kicker,
+.journey-direct-label,
+.journey-form-label {
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.6;
+  letter-spacing: 0.12em;
+}
+
+/* BRAND AND CARD SUBTITLES */
+
+.brand-subtitle,
+.path-subtitle,
+.footer-brand-subtitle,
+.program-detail-meta {
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* MOBILE TYPOGRAPHY */
+
+@media (max-width: 600px) {
+  .hero-eyebrow,
+  .philosophy-label,
+  .four-paths-label,
+  .wisdom-label,
+  .programs-label,
+  .audience-label,
+  .story-label,
+  .giving-back-label,
+  .final-journey-label,
+  .inner-page-eyebrow,
+  .approach-kicker,
+  .journey-contact-kicker,
+  .journey-form-label {
+    font-size: 12px;
+    letter-spacing: 0.1em;
+  }
+}
+
+
+/* =====================================================
+   YOGA PATHS — RESPONSIVE PUZZLE BACKGROUNDS
+===================================================== */
+
+/* TABLET — 601px to 1050px */
+@media (min-width: 601px) and (max-width: 1050px) {
+
+  .path-card::before {
+    top: 20px;
+    right: 10px;
+
+    width: 170px;
+    height: 170px;
+
+    opacity: 0.40;
+  }
+
+}
+
+/* MOBILE — 600px and below */
+@media (max-width: 600px) {
+
+  .path-card::before {
+    top: 20px;
+    right: 5px;
+
+    width: 150px;
+    height: 150px;
+
+    opacity: 0.35;
+  }
+
+}
+
+/* SMALL MOBILE — 380px and below */
+@media (max-width: 380px) {
+
+  .path-card::before {
+    top: 20px;
+    right: 5px;
+
+    width: 125px;
+    height: 125px;
+
+    opacity: 0.30;
+  }
+
+}
+/* PROGRAM JOURNEY — CLOSING STATEMENT */
+
+.program-journeys .programs-note p {
+  font-size: 18px !important;
+  line-height: 1.4;
+  font-family: var(--serif);
+  font-style: italic;
+  text-align: center;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .program-journeys .programs-note p {
+    font-size: 20px !important;
+    max-width: 280px;
+    flex-shrink: 1;
+  }
 }
