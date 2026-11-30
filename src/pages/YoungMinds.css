@@ -47,12 +47,12 @@
   margin-top: 22px;
 }
 
-.young-lead {
-  color: var(--forest) !important;
+.young-intro-copy .young-lead {
+  color: var(--forest);
 
   font-family: var(--serif);
-  font-size: 22px !important;
-  line-height: 1.45 !important;
+  font-size: 22px;
+  line-height: 1.45;
 }
 
 

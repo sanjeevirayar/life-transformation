@@ -53,13 +53,13 @@
   margin-top: 22px;
 }
 
-.programs-page-lead {
-  color: var(--forest) !important;
+.programs-page-intro-copy .programs-page-lead {
+  color: var(--forest);
 
   font-family: var(--serif);
-  font-size: 22px !important;
+  font-size: 22px;
 
-  line-height: 1.45 !important;
+  line-height: 1.45;
 }
 
 
