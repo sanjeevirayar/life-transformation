@@ -501,7 +501,6 @@ function Home() {
         {/* =====================================================
             WHO THIS IS FOR
         ===================================================== */}
-
         <section className="audience-section">
           <div className="audience-section-inner">
             <div className="audience-heading">
@@ -624,6 +623,7 @@ function Home() {
             </div>
           </div>
         </section>
+
 
         {/* =====================================================
             HER STORY PREVIEW
