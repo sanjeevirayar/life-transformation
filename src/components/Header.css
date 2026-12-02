@@ -1,4 +1,3 @@
-
 /* =========================================================
    AWAKEN THE KRISHNA WITHIN
    HEADER COMPONENT
@@ -216,10 +215,12 @@
     display: none;
     flex-direction: column;
     align-items: center;
-    gap: 22px;
+    gap: 16px;
 
     width: 100%;
-    padding: 30px 20px;
+    padding: 24px 20px;
+    max-height: 70vh;
+    overflow-y: auto;
 
     background: var(--ivory-light);
     border-bottom: 1px solid var(--border);
@@ -229,8 +230,10 @@
     display: flex;
   }
 
-  .main-nav a {
-    font-size: 14px;
+  .site-header .main-nav a {
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.6;
   }
 
   .menu-toggle {
@@ -292,17 +295,18 @@
 
   .brand-copy {
     display: flex;
+    min-width: 0;
   }
 
   .brand-name {
-    font-size: clamp(13px, 3.2vw, 16px);
+    font-size: clamp(14px, 3.6vw, 18px);
     line-height: 1.15;
     letter-spacing: 0.01em;
   }
 
-  .brand-subtitle {
+  .site-header .brand-subtitle {
     margin-top: 4px;
-    font-size: 7px;
+    font-size: 10px;
     line-height: 1.3;
     letter-spacing: 0.02em;
   }
@@ -311,8 +315,15 @@
     gap: 8px;
   }
 
-  .menu-toggle {
-    font-size: 24px;
-    flex-shrink: 0;
-  }
+.menu-toggle {
+  font-size: 26px;
+  flex-shrink: 0;
+
+  min-width: 44px;
+  min-height: 44px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
 }

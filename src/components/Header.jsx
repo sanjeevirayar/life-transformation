@@ -1,5 +1,7 @@
+
 import { useState } from "react";
 import { Link } from "react-router-dom";
+import { siteConfig } from "../data/siteConfig";
 import "./Header.css";
 
 function Header() {
@@ -17,22 +19,23 @@ function Header() {
           <Link to="/" className="brand">
             <img
               src="/images/jigna-logo.png"
-              alt="Awaken the Krishna Within"
+              alt={siteConfig.brand.name}
               className="brand-logo"
             />
 
             <div className="brand-copy">
               <span className="brand-name">
-                Awaken the Krishna Within
+                {siteConfig.brand.name}
               </span>
 
               <span className="brand-subtitle">
-                Conscious Living & Inner Transformation
+                {siteConfig.brand.tagline}
               </span>
             </div>
           </Link>
 
           <nav className={`main-nav ${menuOpen ? "nav-open" : ""}`}>
+
             <Link to="/approach" onClick={() => setMenuOpen(false)}>
               Our Approach
             </Link>
@@ -56,6 +59,11 @@ function Header() {
             <Link to="/giving-back" onClick={() => setMenuOpen(false)}>
               Giving Back
             </Link>
+
+            <Link to="/contact" onClick={() => setMenuOpen(false)}>
+              Contact
+            </Link>
+
           </nav>
 
           <div className="header-actions">

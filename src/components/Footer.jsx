@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import "./Footer.css";
+import { siteConfig } from "../data/siteConfig";
 
 function Footer() {
   return (
@@ -117,7 +118,7 @@ function Footer() {
       <div className="footer-bottom">
 
         <span>
-          © {new Date().getFullYear()} Awaken the Krishna Within
+          © {new Date().getFullYear()} {siteConfig.brand.name}
         </span>
 
         <div className="footer-bottom-center">

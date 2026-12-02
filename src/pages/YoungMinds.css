@@ -130,10 +130,12 @@
 .young-pillars-grid p {
   margin-top: 18px;
 
-  color: rgba(255, 255, 255, 0.55);
+  color: rgba(255, 255, 255, 0.78);
 
-  font-size: 10.5px;
-  line-height: 1.9;
+  font-size: 16px;
+  font-weight: 400;
+
+  line-height: 1.8;
 }
 
 
@@ -226,10 +228,12 @@
 .young-explore-grid p {
   margin-top: 13px;
 
-  color: var(--muted);
+  color: var(--readable-text);
 
-  font-size: 10.5px;
-  line-height: 1.9;
+  font-size: 16px;
+  font-weight: 400;
+
+  line-height: 1.8;
 }
 
 
@@ -320,10 +324,12 @@
 .young-age-grid p {
   margin-top: 14px;
 
-  color: var(--muted);
+  color: var(--readable-text);
 
-  font-size: 10.5px;
-  line-height: 1.9;
+  font-size: 16px;
+  font-weight: 400;
+
+  line-height: 1.8;
 }
 
 .young-age-tags {
@@ -599,7 +605,10 @@
 }
 
 
+
 @media (max-width: 650px) {
+
+  /* SECTION SPACING */
 
   .young-intro,
   .young-pillars,
@@ -608,15 +617,34 @@
   .young-practices,
   .young-parents,
   .young-cta {
-    padding: 95px 0 105px;
+    padding: 60px 0 70px;
   }
+
+  /* SECTION HEADINGS */
+
+  .young-intro h2,
+  .young-pillars h2,
+  .young-explore-heading h2,
+  .young-age-heading h2,
+  .young-practices h2,
+  .young-parent-content h2,
+  .young-cta h2 {
+    font-size: clamp(36px, 10vw, 44px);
+    line-height: 1.05;
+  }
+
+  /* SINGLE-COLUMN LAYOUT */
 
   .young-pillars-grid,
   .young-practice-row {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
+  /* FOUR PILLARS */
+
   .young-pillars-grid article {
+    padding: 28px 24px;
+
     border-left: 1px solid rgba(255, 255, 255, 0.14);
   }
 
@@ -624,23 +652,79 @@
     border-top: 1px solid rgba(255, 255, 255, 0.14);
   }
 
+  .young-pillars-grid h3 {
+    font-size: 28px;
+    line-height: 1.15;
+  }
+
+  .young-pillars-grid p {
+    font-size: 16px;
+    line-height: 1.8;
+  }
+
+  /* EXPLORATION CARDS */
+
+  .young-explore-grid article {
+    padding: 28px 24px;
+  }
+
+  .young-explore-grid h3 {
+    font-size: 28px;
+    line-height: 1.15;
+  }
+
+  .young-explore-grid p {
+    font-size: 16px;
+    line-height: 1.8;
+  }
+
+  /* AGE GROUP CARDS */
+
+  .young-age-grid article {
+    padding: 28px 24px;
+  }
+
+  .young-age-grid h3 {
+    font-size: 30px;
+    line-height: 1.1;
+  }
+
+  .young-age-grid p {
+    font-size: 16px;
+    line-height: 1.8;
+  }
+
+  .young-age-tags span {
+    font-size: 9px;
+  }
+
+  /* SUPPORTING PRACTICES */
+
   .young-practice-row div:nth-child(odd),
   .young-practice-row div:nth-child(even) {
     padding-left: 0;
     padding-right: 0;
+
     border-left: none;
   }
 
+  /* PARENTS SECTION */
+
   .young-parents-inner {
-    grid-template-columns: 1fr;
-    gap: 28px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
   }
 
   .young-parent-mark {
     width: 78px;
     height: 78px;
+
     font-size: 27px;
   }
 
-}
+  .young-parents .young-parent-content p {
+    font-size: 16px;
+    line-height: 1.8;
+  }
 
+}

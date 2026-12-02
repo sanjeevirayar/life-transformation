@@ -436,7 +436,7 @@
   font-weight: 400;
 }
 
-.four-paths-header > p {
+.four-paths-header>p {
   max-width: 650px;
 
   margin-top: 30px;
@@ -526,7 +526,7 @@
 }
 
 /* Keep text and icons above the illustrations */
-.path-card > * {
+.path-card>* {
   position: relative;
   z-index: 1;
 }
@@ -593,7 +593,7 @@
   text-transform: uppercase;
 }
 
-.path-card > p {
+.path-card>p {
   min-height: 150px;
 
   color: var(--muted);
@@ -745,7 +745,7 @@
     border-top: 1px solid var(--border);
   }
 
-  .path-card > p {
+  .path-card>p {
     min-height: auto;
   }
 
@@ -834,7 +834,7 @@
   font-weight: 400;
 }
 
-.programs-header > p {
+.programs-header>p {
   max-width: 680px;
 
   margin-top: 30px;
@@ -1160,17 +1160,16 @@
   -webkit-text-fill-color: #f4efe6 !important;
   opacity: 1 !important;
 }
+
 /* =========================================================
    PERSONAL JOURNEY
 ========================================================= */
 
 .personal-program {
   background:
-    linear-gradient(
-      135deg,
+    linear-gradient(135deg,
       var(--blush-soft),
-      #faf6ee
-    );
+      #faf6ee);
 }
 
 .personal-steps {
@@ -1395,7 +1394,7 @@
   font-weight: 400;
 }
 
-.audience-heading > p {
+.audience-heading>p {
   max-width: 680px;
 
   margin-top: 30px;
@@ -1438,20 +1437,16 @@
 
 .audience-women {
   background:
-    linear-gradient(
-      145deg,
+    linear-gradient(145deg,
       #f7e8e4,
-      #f8f2ea
-    );
+      #f8f2ea);
 }
 
 .audience-young {
   background:
-    linear-gradient(
-      145deg,
+    linear-gradient(145deg,
       #edf1e8,
-      #f8f3ea
-    );
+      #f8f3ea);
 }
 
 
@@ -1570,10 +1565,11 @@
 
   gap: 13px;
 
-  margin-top: 45px;
+  margin-top: 30px;
+  margin-bottom: 16px;
 }
 
-.audience-message > span {
+.audience-message>span {
   width: 34px;
   height: 1px;
 
@@ -1593,9 +1589,11 @@
    LINK
 ========================================================= */
 
-.audience-link {
+.audience-card .audience-link {
   margin-top: auto;
-  padding-top: 26px;
+
+  padding: 8px 0 0;
+  min-height: unset;
 
   display: flex;
   align-items: center;
@@ -1605,10 +1603,11 @@
 
   color: var(--forest);
 
-  font-size: 9px;
+  font-size: 12px;
   font-weight: 600;
+  line-height: 1.4;
 
-  letter-spacing: 0.12em;
+  letter-spacing: 0.035em;
   text-transform: uppercase;
 }
 
@@ -1645,29 +1644,29 @@
 @media (max-width: 600px) {
 
   .audience-section {
-    padding: 90px 0 100px;
+    padding: 60px 0 70px;
   }
 
   .audience-card {
-    min-height: 560px;
-
-    padding: 34px 25px;
+    min-height: auto;
+    padding: 30px 24px;
   }
 
   .audience-card-number {
     right: 20px;
-
     font-size: 82px;
   }
 
   .audience-message {
-    align-items: flex-start;
+    align-items: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
   }
 
   .audience-message p {
-    max-width: 260px;
-
-    font-size: 13px;
+    max-width: none;
+    font-size: 18px;
+    line-height: 1.4;
   }
 
 }
@@ -1863,7 +1862,7 @@
 
   color: var(--gold);
 
-  font-size: 9px;
+  font-size: 11px;
   font-weight: 600;
 
   letter-spacing: 0.13em;
@@ -1891,7 +1890,7 @@
   line-height: 1.9;
 }
 
-.story-milestone p + p {
+.story-milestone p+p {
   margin-top: 9px;
 }
 
@@ -2115,7 +2114,7 @@
   color: white;
 
   font-family: var(--serif);
-  font-size: clamp(58px, 6vw, 90px);
+  font-size: clamp(40px, 11vw, 52px);
   font-weight: 400;
 
   line-height: 0.92;
@@ -2137,7 +2136,7 @@
   max-width: 600px;
 }
 
-.giving-back-content > p {
+.giving-back-content>p {
   color: rgba(255, 255, 255, 0.6);
 
   font-size: 12px;
@@ -2146,7 +2145,7 @@
   line-height: 1.95;
 }
 
-.giving-back-content > p + p {
+.giving-back-content>p+p {
   margin-top: 22px;
 }
 
@@ -2337,6 +2336,7 @@
   }
 
 }
+
 /* PROGRAM JOURNEY — CLOSING STATEMENT */
 
 .program-journeys .programs-note p {
@@ -2373,12 +2373,10 @@
   min-height: calc(100vh - 126px);
   overflow: hidden;
 
-  background: linear-gradient(
-    110deg,
-    var(--ivory-light) 0%,
-    var(--ivory) 55%,
-    #f1ebe1 100%
-  );
+  background: linear-gradient(110deg,
+      var(--ivory-light) 0%,
+      var(--ivory) 55%,
+      #f1ebe1 100%);
 }
 
 
@@ -2609,9 +2607,7 @@
   height: auto;
   object-fit: contain;
 
-  filter: drop-shadow(
-    0 24px 30px rgba(44, 47, 42, 0.08)
-  );
+  filter: drop-shadow(0 24px 30px rgba(44, 47, 42, 0.08));
 }
 
 /* Text above emblem */
@@ -2628,7 +2624,7 @@
 
   margin-bottom: 14px;
 
-  color: var(--gold);
+  color: var(--forest);
   font-size: 12px;
   font-weight: 600;
   letter-spacing: 0.2em;
@@ -2656,7 +2652,7 @@
 
   color: var(--muted);
   font-family: var(--serif);
-  font-size: 18px;
+  font-size: 17px;
   font-style: italic;
   letter-spacing: 0.04em;
   text-align: center;
@@ -2740,30 +2736,31 @@
 
 @media (max-width: 600px) {
 
-  .hero-inner {
-    width: 88%;
-    gap: 50px;
-    padding-top: 55px;
-    padding-bottom: 75px;
-  }
+.hero-inner {
+  width: 88%;
+  gap: 35px;
+  padding-top: 40px;
+  padding-bottom: 50px;
+}
 
   .hero-eyebrow {
     font-size: 12px;
     letter-spacing: 0.18em;
   }
 
-  .hero h1 {
-    font-size: clamp(58px, 18vw, 80px);
-  }
+.hero h1 {
+  font-size: clamp(48px, 14vw, 64px);
+}
 
-  .hero-description {
-    margin-top: 30px;
-    font-size: 22px;
-  }
+.hero-description {
+  margin-top: 24px;
+  font-size: 22px;
+}
 
-  .hero-supporting {
-    font-size: 12px;
-  }
+.hero-supporting {
+  font-size: 16px;
+  line-height: 1.8;
+}
 
   .hero-actions {
     align-items: flex-start;
@@ -2775,20 +2772,21 @@
     width: 92%;
   }
 
-  .hero-circle-text {
-    gap: 7px;
-    font-size: 11px;
-    letter-spacing: 0.12em;
-  }
+.hero-circle-text {
+  gap: 7px;
+  font-size: 14px;
+  letter-spacing: 0.08em;
+}
 
   .hero-emblem-caption {
     gap: 8px;
   }
 
-  .hero-emblem-caption p {
-    font-size: 11px;
-    letter-spacing: 0.01em;
-  }
+.hero-emblem-caption p {
+  font-size: 18px;
+  letter-spacing: 0.01em;
+  flex-shrink: 1;
+}
 
   .hero-scroll {
     display: none;
@@ -2803,15 +2801,16 @@
 @media (max-width: 380px) {
 
   .hero h1 {
-    font-size: 54px;
+    font-size: 48px;
   }
 
   .hero-circle-text {
-    font-size: 7px;
+    font-size: 12px;
     gap: 5px;
   }
 
   .hero-emblem-caption p {
-    font-size: 10px;
+    font-size: 16px;
   }
+
 }

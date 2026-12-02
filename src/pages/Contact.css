@@ -1,10 +1,9 @@
 /* =========================================================
    CONTACT PAGE — ISOLATED LAYOUT
 ========================================================= */
-
 .journey-contact {
   width: 100%;
-  padding: 130px 0 145px;
+  padding: 60px 0 80px;
   background: var(--ivory-light);
 }
 
@@ -14,7 +13,7 @@
 
   display: grid;
   grid-template-columns: minmax(0, 0.78fr) minmax(0, 1.22fr);
-  gap: 90px;
+  gap: 60px;
 
   align-items: start;
 }
@@ -324,9 +323,14 @@
     padding: 16px;
   }
 
+  .journey-direct-details {
+    min-width: 0;
+  }
 
   .journey-direct-details strong {
     font-size: 18px;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
   }
 
 }
@@ -457,13 +461,13 @@
 .journey-choice > span {
   margin-top: 13px;
 
-  color: var(--muted);
+  color: var(--readable-text);
 
   font-family: var(--sans);
-  font-size: 9px;
-  font-weight: 300;
+  font-size: 13px;
+  font-weight: 400;
 
-  line-height: 1.7;
+  line-height: 1.8;
 }
 
 .journey-choice.active strong {
@@ -471,7 +475,7 @@
 }
 
 .journey-choice.active > span {
-  color: rgba(255, 255, 255, 0.6);
+  color: rgba(255, 255, 255, 0.78);
 }
 
 
@@ -715,12 +719,13 @@
   color: var(--gold);
 
   font-family: var(--serif);
-  font-size: 15px;
+  font-size: 34px;
   font-style: italic;
+  font-weight: 400;
 }
 
 .journey-contact-closing h2 {
-  margin-top: 21px;
+  margin-top: 8px;
 
   color: var(--forest-deep);
 
@@ -777,43 +782,169 @@
    MOBILE
 ========================================================= */
 
+
 @media (max-width: 700px) {
 
+  /* MAIN CONTACT SECTION */
+
   .journey-contact {
-    padding: 90px 0 100px;
+    padding: 50px 0 60px;
   }
 
   .journey-contact-shell {
     width: 88%;
 
-    gap: 55px;
+    grid-template-columns: minmax(0, 1fr);
+
+    gap: 35px;
   }
+
+  /* LEFT COLUMN */
 
   .journey-contact-copy h2 {
-    font-size: 49px;
+    font-size: clamp(38px, 10vw, 44px);
+    line-height: 1.05;
   }
+
+  .journey-contact-lead {
+    font-size: 20px;
+    line-height: 1.5;
+  }
+
+  .journey-contact-text {
+    font-size: 16px;
+    line-height: 1.8;
+  }
+
+  .journey-contact-points > div {
+    padding: 15px 0;
+  }
+
+  .journey-contact-points > div > span {
+    font-size: 12px;
+  }
+
+  .journey-contact .journey-contact-points p {
+    font-size: 16px;
+    line-height: 1.8;
+  }
+
+  /* ENQUIRY FORM CARD */
 
   .journey-contact-card {
-    padding: 30px 22px;
+    padding: 28px 20px;
   }
 
+  .journey-form-block {
+    padding-bottom: 28px;
+    margin-bottom: 28px;
+  }
+
+  /* FORM HEADINGS */
+
+  .journey-form-block h2 {
+    font-size: 30px;
+    line-height: 1.15;
+  }
+
+  .journey-form-block h3 {
+    font-size: 28px;
+    line-height: 1.15;
+  }
+
+  /* INQUIRY OPTIONS */
+
   .journey-choice-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .journey-choice {
     min-height: auto;
+
+    padding: 20px;
   }
+
+  .journey-choice strong {
+    font-size: 24px;
+    line-height: 1.2;
+  }
+
+  .journey-choice > span {
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  /* FORM INPUTS */
 
   .journey-input-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
+  .journey-contact-form .journey-field label {
+    font-size: 13px;
+    line-height: 1.5;
+  }
+
+  .journey-contact-form .journey-field input,
+  .journey-contact-form .journey-field select,
+  .journey-contact-form .journey-field textarea {
+    width: 100%;
+    min-width: 0;
+
+    box-sizing: border-box;
+
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  .journey-field input,
+  .journey-field select {
+    min-height: 48px;
+  }
+
+  .journey-field textarea {
+    min-height: 140px;
+  }
+
+  /* CONSENT */
+
+  .journey-contact-form .journey-consent > span {
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  /* SUBMIT BUTTON */
+
+  .journey-contact-form .journey-send {
+    width: 100%;
+    min-height: 50px;
+
+    font-size: 12px;
+  }
+
+  /* CLOSING SECTION */
+
   .journey-contact-closing {
-    padding: 95px 0 105px;
+    padding: 55px 0 60px;
+  }
+
+  .journey-contact-closing-inner > span {
+    font-size: 28px;
+    line-height: 1.4;
+  }
+
+  .journey-contact-closing h2 {
+    font-size: clamp(36px, 10vw, 44px);
+    line-height: 1.05;
+  }
+
+  .journey-contact-closing p {
+    font-size: 16px;
+    line-height: 1.8;
   }
 
 }
+
 
 /* =========================================================
    CONTACT FORM — BACKEND STATES
@@ -837,4 +968,12 @@
   opacity: 0.65;
   cursor: wait;
   transform: none;
+}
+@media (max-width: 700px) {
+
+  .journey-form-error {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
 }

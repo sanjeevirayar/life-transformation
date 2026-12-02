@@ -154,11 +154,12 @@
 .women-experience-grid p {
   margin-top: 14px;
 
-  color: rgba(255, 255, 255, 0.55);
+  color: rgba(255, 255, 255, 0.78);
 
-  font-size: 10.5px;
+  font-size: 16px;
+  font-weight: 400;
 
-  line-height: 1.9;
+  line-height: 1.8;
 }
 
 
@@ -239,11 +240,12 @@
 .women-journey-steps p {
   margin-top: 14px;
 
-  color: var(--muted);
+  color: var(--readable-text);
 
-  font-size: 10.5px;
+  font-size: 16px;
+  font-weight: 400;
 
-  line-height: 1.9;
+  line-height: 1.8;
 }
 
 
@@ -497,6 +499,17 @@
 
   transform: translateY(-4px);
 }
+.women-program-card.women-program-personal:hover {
+  background: var(--forest-deep);
+}
+
+.women-program-card.women-program-personal:hover h3 {
+  color: var(--ivory);
+}
+
+.women-program-card.women-program-personal:hover p {
+  color: rgba(255, 255, 255, 0.78);
+}
 
 .women-program-card > span {
   color: var(--gold);
@@ -548,6 +561,9 @@
 
 .women-program-personal {
   background: var(--forest-deep);
+}
+.women-program-card.women-program-personal p {
+  color: var(--ivory);
 }
 
 .women-program-personal h3 {
@@ -673,7 +689,10 @@
 }
 
 
+
 @media (max-width: 650px) {
+
+  /* SECTION SPACING */
 
   .women-intro,
   .women-experiences,
@@ -682,29 +701,75 @@
   .women-return,
   .women-program-options,
   .women-cta {
-    padding: 95px 0 105px;
+    padding: 60px 0 70px;
   }
+
+  /* SECTION HEADINGS */
+
+  .women-intro h2,
+  .women-experiences-heading h2,
+  .women-journey h2,
+  .women-practices-heading h2,
+  .women-return h2,
+  .women-program-options h2,
+  .women-cta h2 {
+    font-size: clamp(36px, 10vw, 44px);
+    line-height: 1.05;
+  }
+
+  /* SINGLE-COLUMN LAYOUT */
 
   .women-experience-grid,
   .women-journey-steps,
   .women-program-grid,
   .women-practice-list {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
+  /* EXPERIENCE CARDS */
+
   .women-experience-grid article {
+    padding: 28px 24px;
+
     border-left: 1px solid rgba(255, 255, 255, 0.14) !important;
   }
 
-  .women-journey-steps article,
-  .women-program-card {
+  .women-experience-grid article:not(:first-child) {
+    border-top: 1px solid rgba(255, 255, 255, 0.14);
+  }
+
+  .women-experience-grid h3 {
+    font-size: 28px;
+    line-height: 1.15;
+  }
+
+  .women-experience-grid p {
+    font-size: 16px;
+    line-height: 1.8;
+  }
+
+  /* JOURNEY STEPS */
+
+  .women-journey-steps article {
+    padding: 28px 24px;
     border-left: 1px solid var(--border);
   }
 
-  .women-journey-steps article:not(:first-child),
-  .women-program-card:not(:first-child) {
+  .women-journey-steps article:not(:first-child) {
     border-top: 1px solid var(--border);
   }
+
+  .women-journey-steps h3 {
+    font-size: 28px;
+    line-height: 1.15;
+  }
+
+  .women-journey-steps p {
+    font-size: 16px;
+    line-height: 1.8;
+  }
+
+  /* SUPPORTING PRACTICES */
 
   .women-practice-list div:nth-child(odd),
   .women-practice-list div:nth-child(even) {
@@ -714,5 +779,26 @@
     border-left: none;
   }
 
-}
+  /* PROGRAM CARDS */
 
+  .women-program-card {
+    padding: 28px 24px;
+
+    border-left: 1px solid var(--border);
+  }
+
+  .women-program-card:not(:first-child) {
+    border-top: 1px solid var(--border);
+  }
+
+  .women-program-card h3 {
+    font-size: 30px;
+    line-height: 1.1;
+  }
+
+  .women-program-grid .women-program-card p {
+    font-size: 16px;
+    line-height: 1.8;
+  }
+
+}

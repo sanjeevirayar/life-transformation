@@ -1,3 +1,4 @@
+
 /* =========================================================
    404 PAGE
 ========================================================= */
@@ -11,7 +12,7 @@
   align-items: center;
   justify-content: center;
 
-  padding: 120px 0;
+  padding: 70px 0;
 
   overflow: hidden;
 
@@ -25,6 +26,8 @@
 
   text-align: center;
 }
+
+/* BACKGROUND WATERMARK */
 
 .not-found::before {
   content: "404";
@@ -47,6 +50,8 @@
   pointer-events: none;
 }
 
+/* CONTENT CONTAINER */
+
 .not-found-inner {
   position: relative;
   z-index: 2;
@@ -56,24 +61,28 @@
   margin: 0 auto;
 }
 
+/* ERROR CODE */
+
 .not-found-code {
   display: block;
 
-  margin-bottom: 25px;
+  margin-bottom: 20px;
 
   color: var(--gold);
 
-  font-size: 9px;
+  font-size: 18px;
   font-weight: 600;
 
   letter-spacing: 0.28em;
 }
 
+/* SYMBOL */
+
 .not-found-symbol {
   width: 70px;
   height: 70px;
 
-  margin: 0 auto 27px;
+  margin: 0 auto 24px;
 
   display: flex;
   align-items: center;
@@ -85,8 +94,10 @@
   color: var(--gold);
 
   font-family: var(--serif);
-  font-size: 28px;
+  font-size: 32px;
 }
+
+/* SECTION LABEL */
 
 .not-found-label {
   display: block;
@@ -95,12 +106,15 @@
 
   color: var(--gold);
 
-  font-size: 8px;
+  font-size: 13px;
   font-weight: 600;
 
-  letter-spacing: 0.22em;
+  line-height: 1.6;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
 }
+
+/* MAIN HEADING */
 
 .not-found h1 {
   margin: 0;
@@ -121,20 +135,25 @@
   font-weight: 400;
 }
 
+/* DESCRIPTION */
+
 .not-found p {
   max-width: 580px;
 
   margin: 29px auto 0;
 
-  color: var(--muted);
+  color: var(--readable-text);
 
-  font-size: 11px;
+  font-size: 16px;
+  font-weight: 400;
 
-  line-height: 1.9;
+  line-height: 1.8;
 }
 
+/* ACTION BUTTONS */
+
 .not-found-actions {
-  margin-top: 42px;
+  margin-top: 32px;
 
   display: flex;
   align-items: center;
@@ -143,28 +162,69 @@
   gap: 32px;
 }
 
-
 /* =========================================================
    404 RESPONSIVE
 ========================================================= */
 
+
 @media (max-width: 600px) {
 
   .not-found {
-    min-height: 70vh;
+    min-height: 65vh;
 
-    padding: 90px 0 100px;
+    padding: 55px 0 65px;
+  }
+
+  .not-found-inner {
+    width: 88%;
+  }
+
+  .not-found::before {
+    font-size: clamp(180px, 60vw, 350px);
+  }
+
+  .not-found-code {
+    font-size: 16px;
+    margin-bottom: 18px;
+  }
+
+  .not-found-symbol {
+    width: 60px;
+    height: 60px;
+
+    font-size: 28px;
+
+    margin-bottom: 22px;
+  }
+
+  .not-found-label {
+    font-size: 12px;
+    letter-spacing: 0.1em;
+
+    margin-bottom: 18px;
   }
 
   .not-found h1 {
-    font-size: 50px;
+    font-size: clamp(36px, 10vw, 48px);
+    line-height: 1.05;
+  }
+
+  .not-found p {
+    margin-top: 24px;
+
+    font-size: 16px;
+    line-height: 1.8;
   }
 
   .not-found-actions {
-    flex-direction: column;
+    margin-top: 28px;
 
-    gap: 24px;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .not-found-actions .final-primary-button {
+    min-height: 44px;
   }
 
 }
-

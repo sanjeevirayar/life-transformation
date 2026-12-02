@@ -252,11 +252,13 @@
    8. MOBILE RESPONSIVE
 ========================================================= */
 
+
 @media (max-width: 600px) {
 
   .footer-inner {
-    grid-template-columns: 1fr;
-    gap: 48px;
+    grid-template-columns: minmax(0, 1fr);
+
+    gap: 32px;
     padding: 40px 0 30px;
   }
 
@@ -266,8 +268,25 @@
   }
 
   .footer-brand h3 {
-    font-size: 25px;
+    font-size: 26px;
+    line-height: 1.2;
   }
+
+  .footer .footer-brand-subtitle {
+    font-size: 12px;
+    line-height: 1.5;
+  }
+
+  .footer-bottom {
+    gap: 12px;
+    padding: 22px 0;
+  }
+
+  .footer-bottom > span {
+    font-size: 12px;
+    line-height: 1.6;
+  }
+
 }
 
 

@@ -204,18 +204,24 @@
 @media (max-width: 600px) {
 
   .final-journey {
-    padding: 100px 0 110px;
+    padding: 60px 0 70px;
   }
 
   .final-journey h2 {
-    font-size: 43px;
+    font-size: clamp(36px, 10vw, 44px);
+    line-height: 1.05;
+  }
+
+  .final-journey > .final-journey-inner > p {
+    font-size: 16px;
+    line-height: 1.8;
   }
 
   .final-journey-actions {
     flex-direction: column;
+    align-items: center;
 
-    gap: 25px;
+    gap: 20px;
   }
 
 }
-

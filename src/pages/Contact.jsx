@@ -2,7 +2,7 @@ import { useState } from "react";
 
 import Header from "../components/Header";
 import Footer from "../components/Footer";
-import PageHero from "../components/PageHero";
+import { siteConfig } from "../data/siteConfig";
 
 function Contact() {
   const [inquiryType, setInquiryType] = useState("myself");
@@ -94,18 +94,6 @@ function Contact() {
       <main>
 
         {/* =====================================================
-            HERO
-        ===================================================== */}
-
-        <PageHero
-          eyebrow="Begin Your Journey"
-          title="Every journey begins"
-          italic="with a first step."
-          description="You do not need to know exactly which journey is right for you. Begin by sharing a little about where you are and what you are looking for."
-        />
-
-
-        {/* =====================================================
             CONTACT SECTION
         ===================================================== */}
 
@@ -188,7 +176,7 @@ function Contact() {
                 </span>
 
                 <a
-                  href="tel:+919137675190"
+                  href={siteConfig.contact.phone.href}
                   className="journey-phone"
                 >
 
@@ -199,14 +187,14 @@ function Contact() {
                   <div>
                     <small>Call Jigna</small>
                     <strong>
-                      +91 91376 75190
+                      {siteConfig.contact.phone.display}
                     </strong>
                   </div>
 
                 </a>
 
                 <a
-                  href="mailto:jignav2211@gmail.com"
+                  href={siteConfig.contact.email.href}
                   className="journey-phone journey-email"
                 >
                   <div className="journey-phone-icon">
@@ -215,7 +203,7 @@ function Contact() {
 
                   <div>
                     <small>Email Jigna</small>
-                    <strong>jignav2211@gmail.com</strong>
+                    <strong>{siteConfig.contact.email.address}</strong>
                   </div>
                 </a>
 

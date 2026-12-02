@@ -49,7 +49,7 @@
   line-height: 1.95;
 }
 
-.programs-page-intro-copy p + p {
+.programs-page-intro-copy p+p {
   margin-top: 22px;
 }
 
@@ -155,7 +155,7 @@
   color: var(--gold);
 
   font-family: var(--serif);
-  font-size: 18px;
+  font-size: 24px;
   font-style: italic;
 }
 
@@ -181,8 +181,9 @@
 
   color: var(--gold);
 
-  font-size: 8px;
+  font-size: 10px;
   font-weight: 600;
+  line-height: 1.6;
 
   letter-spacing: 0.18em;
   text-transform: uppercase;
@@ -255,7 +256,7 @@
   border-top: 1px solid rgba(255, 255, 255, 0.15);
 }
 
-.program-phase-stack > div {
+.program-phase-stack>div {
   padding: 22px 0;
 
   border-bottom: 1px solid rgba(255, 255, 255, 0.15);
@@ -343,7 +344,7 @@
   font-weight: 400;
 }
 
-.personal-journey-heading > p {
+.personal-journey-heading>p {
   max-width: 610px;
 
   margin-top: 28px;
@@ -368,13 +369,13 @@
   border-bottom: 1px solid var(--border);
 }
 
-.personal-journey-flow > div {
+.personal-journey-flow>div {
   padding: 30px;
 
   border-right: 1px solid var(--border);
 }
 
-.personal-journey-flow > div:first-child {
+.personal-journey-flow>div:first-child {
   border-left: 1px solid var(--border);
 }
 
@@ -544,7 +545,7 @@
   margin: 0 auto;
 }
 
-.programs-page-cta-inner > span {
+.programs-page-cta-inner>span {
   color: var(--gold);
 
   font-size: 8px;
@@ -605,52 +606,122 @@
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .personal-journey-flow > div:nth-child(3),
-  .personal-journey-flow > div:nth-child(4) {
+  .personal-journey-flow>div:nth-child(3),
+  .personal-journey-flow>div:nth-child(4) {
     border-top: 1px solid var(--border);
   }
 
 }
 
 
+
 @media (max-width: 650px) {
+
+  /* SECTION SPACING */
 
   .programs-page-intro,
   .personal-journey-page,
   .program-methods,
   .program-note-section,
   .programs-page-cta {
-    padding: 95px 0 105px;
+    padding: 60px 0 70px;
   }
 
+  /* PROGRAM DETAILS */
+
   .program-detail {
-    padding: 85px 0;
+    padding: 55px 0 65px;
   }
 
   .program-detail-inner {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
   }
 
   .program-detail-side {
     grid-column: auto;
   }
 
+  /* PROGRAM NUMBER AND DURATION */
+
   .program-detail-meta {
     flex-direction: row;
     justify-content: space-between;
+    align-items: center;
+  }
+
+  .program-detail .program-detail-number {
+    font-size: 12px;
+  }
+
+  .program-detail-duration {
+    font-size: 22px;
+  }
+
+  /* PROGRAM TITLES */
+
+  .program-detail-main h2 {
+    font-size: clamp(44px, 12vw, 56px);
+    line-height: 1.02;
+  }
+
+  .program-detail .program-detail-label {
+    font-size: 12px;
+    letter-spacing: 0.1em;
+  }
+
+  .program-detail-tagline {
+    margin-top: 15px;
+
+    font-size: 22px;
+    line-height: 1.4;
+  }
+
+  .program-detail-description {
+    margin-top: 20px;
+
+    font-size: 16px;
+    line-height: 1.8;
+  }
+
+  /* THE JOURNEY MAY EXPLORE */
+
+  .program-side-title {
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  .program-detail-side li {
+    font-size: 16px;
+    line-height: 1.8;
+  }
+
+  /* PERSONAL JOURNEY */
+
+  .personal-journey-heading h2 {
+    font-size: clamp(36px, 10vw, 44px);
+    line-height: 1.05;
   }
 
   .personal-journey-flow {
     grid-template-columns: 1fr;
   }
 
-  .personal-journey-flow > div {
+  .personal-journey-flow>div {
     border-left: 1px solid var(--border);
   }
 
-  .personal-journey-flow > div:not(:first-child) {
+  .personal-journey-flow>div:not(:first-child) {
     border-top: 1px solid var(--border);
   }
 
-}
+  .personal-journey-flow h3 {
+    font-size: 28px;
+  }
 
+  .personal-journey-page .personal-journey-flow p {
+    font-size: 16px;
+    line-height: 1.8;
+  }
+
+}

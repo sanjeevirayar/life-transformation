@@ -29,7 +29,6 @@
 
 .final-journey > .final-journey-inner > p,
 
-.inner-page-hero p,
 
 .approach-intro-copy p,
 .sacred-approach-header > p,
@@ -72,9 +71,7 @@
 
 .journey-contact-text,
 .journey-contact-points p,
-.journey-contact-closing p,
-
-.not-found p {
+.journey-contact-closing p{
 
   color: var(--readable-text);
 
@@ -267,16 +264,10 @@
   font-size: 10px;
 }
 
-.hero-circle-text,
 .hero-scroll {
-
   font-size: 10px;
 }
 
-.hero-emblem-caption p {
-
-  font-size: var(--text-caption);
-}
 
 
 /* =========================================================
@@ -285,9 +276,7 @@
 
 .programs-note p,
 .audience-message p,
-.return-within-line p,
-.many-worlds-list small,
-.journey-contact-closing-inner > span {
+.many-worlds-list small {
 
   font-size: var(--text-caption);
 }

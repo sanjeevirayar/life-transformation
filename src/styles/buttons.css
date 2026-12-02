@@ -57,6 +57,7 @@
 /* Mobile */
 
 @media (max-width: 600px) {
+
   .header-cta,
   .button-primary,
   .button-text,
@@ -68,14 +69,16 @@
   .giving-back-link,
   .journey-send {
     font-size: 12px;
+    line-height: 1.4;
   }
 
   .header-cta,
   .button-primary,
   .final-primary-button,
   .journey-send {
-    min-height: 42px;
-    padding: 10px 17px;
+    min-height: 44px;
+    padding: 11px 18px;
   }
+
 }
 

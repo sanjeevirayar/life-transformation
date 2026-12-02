@@ -1,3 +1,4 @@
+
 /* =========================================================
    INNER PAGE HERO
 ========================================================= */
@@ -20,6 +21,10 @@
       #f1e6e1 100%
     );
 }
+
+/* =========================================================
+   BACKGROUND DECORATIONS
+========================================================= */
 
 .inner-page-hero::before {
   content: "";
@@ -52,6 +57,10 @@
   background: rgba(234, 220, 216, 0.2);
 }
 
+/* =========================================================
+   HERO CONTAINER
+========================================================= */
+
 .inner-page-hero-inner {
   position: relative;
   z-index: 2;
@@ -63,6 +72,10 @@
   padding: 90px 0;
 }
 
+/* =========================================================
+   SECTION LABEL
+========================================================= */
+
 .inner-page-eyebrow {
   display: flex;
   align-items: center;
@@ -73,10 +86,12 @@
 
   color: var(--gold);
 
-  font-size: 9px;
+  font-family: var(--sans);
+  font-size: 13px;
   font-weight: 600;
 
-  letter-spacing: 0.24em;
+  line-height: 1.6;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
 }
 
@@ -86,6 +101,10 @@
 
   background: var(--gold);
 }
+
+/* =========================================================
+   HERO HEADING
+========================================================= */
 
 .inner-page-hero h1 {
   max-width: 900px;
@@ -106,37 +125,65 @@
   font-weight: 400;
 }
 
+/* =========================================================
+   HERO DESCRIPTION
+========================================================= */
+
 .inner-page-hero p {
   max-width: 620px;
 
   margin-top: 34px;
 
-  color: var(--muted);
+  color: var(--readable-text);
 
-  font-size: 13px;
-  font-weight: 300;
+  font-family: var(--sans);
+  font-size: 16px;
+  font-weight: 400;
 
-  line-height: 1.9;
+  line-height: 1.8;
 }
 
-
 /* =========================================================
-   INNER PAGE HERO RESPONSIVE
+   TABLET AND MOBILE RESPONSIVE
 ========================================================= */
 
 @media (max-width: 700px) {
 
   .inner-page-hero {
-    min-height: 500px;
+    min-height: auto;
   }
 
   .inner-page-hero-inner {
-    padding: 75px 0;
+    padding: 60px 0;
   }
 
   .inner-page-hero h1 {
-    font-size: 53px;
+    font-size: clamp(40px, 11vw, 58px);
+    line-height: 1.02;
   }
 
 }
 
+@media (max-width: 600px) {
+
+  .inner-page-eyebrow {
+    font-size: 12px;
+    letter-spacing: 0.1em;
+
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+
+  .inner-page-eyebrow span {
+    width: 28px;
+    flex-shrink: 0;
+  }
+
+  .inner-page-hero p {
+    margin-top: 24px;
+
+    font-size: 16px;
+    line-height: 1.8;
+  }
+
+}
